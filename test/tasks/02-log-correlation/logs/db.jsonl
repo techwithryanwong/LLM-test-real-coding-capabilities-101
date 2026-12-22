@@ -1,0 +1,25 @@
+{"id":"db-0001","ts":"2026-11-18T14:00:00.402Z","service":"db","level":"INFO","msg":"database system is ready to accept connections","pid":221}
+{"id":"db-0002","ts":"2026-11-18T14:01:01.000Z","service":"db","level":"INFO","msg":"automatic checkpoint starting: time","checkpoint":"checkpoint_14_01"}
+{"id":"db-0003","ts":"2026-11-18T14:01:01.220Z","service":"db","level":"INFO","msg":"automatic checkpoint complete: wrote 128 buffers","checkpoint":"checkpoint_14_01"}
+{"id":"db-0004","ts":"2026-11-18T14:03:27.512Z","service":"db","level":"WARN","msg":"duration: 418.221 ms statement: SELECT date_trunc(...) FROM analytics_events","pid":887,"application_name":"reporting"}
+{"id":"db-0005","ts":"2026-11-18T14:06:00.510Z","service":"db","level":"INFO","msg":"checkpoint complete: wrote 64 buffers","checkpoint":"checkpoint_14_06"}
+{"id":"db-0006","ts":"2026-11-18T14:08:44.060Z","service":"db","level":"INFO","msg":"execute <unnamed>: SELECT id, currency, total_cents FROM orders WHERE id = $1","pid":4312,"tx":"tx-2b10","duration_ms":1.4}
+{"id":"db-0007","ts":"2026-11-18T14:09:14.020Z","service":"db","level":"WARN","msg":"duration: 882.040 ms statement: SELECT * FROM orders WHERE created_at > $1","pid":889,"application_name":"reporting"}
+{"id":"db-0008","ts":"2026-11-18T14:11:00.310Z","service":"db","level":"INFO","msg":"autovacuum launcher started","pid":3401}
+{"id":"db-0009","ts":"2026-11-18T14:15:00.500Z","service":"db","level":"INFO","msg":"checkpoint complete: wrote 73 buffers","checkpoint":"checkpoint_14_15"}
+{"id":"db-0010","ts":"2026-11-18T14:16:58.412Z","service":"db","level":"INFO","msg":"BEGIN tx-55aa isolation=read committed","pid":4312,"tx":"tx-55aa","application_name":"orders-api"}
+{"id":"db-0011","ts":"2026-11-18T14:16:58.416Z","service":"db","level":"INFO","msg":"UPDATE inventory SET reserved = reserved + 1 WHERE sku = $1 -- tx-55aa","pid":4312,"tx":"tx-55aa","table":"inventory","sku":"SKU-1042","rows":1}
+{"id":"db-0012","ts":"2026-11-18T14:17:05.120Z","service":"db","level":"INFO","msg":"BEGIN tx-91c2 isolation=read committed","pid":4312,"tx":"tx-91c2","application_name":"orders-api"}
+{"id":"db-0013","ts":"2026-11-18T14:17:05.205Z","service":"db","level":"WARN","msg":"lock wait: tx-91c2 waiting for row lock on inventory sku=SKU-1042 held by tx-55aa","pid":4312,"tx":"tx-91c2","blocker_tx":"tx-55aa","table":"inventory","sku":"SKU-1042","wait_event":"transactionid"}
+{"id":"db-0014","ts":"2026-11-18T14:17:06.710Z","service":"db","level":"ERROR","msg":"statement canceled: SQLSTATE 57014 statement_timeout while waiting for lock held by tx-55aa","pid":4312,"tx":"tx-91c2","blocker_tx":"tx-55aa","sqlstate":"57014","timeout_ms":1500}
+{"id":"db-0015","ts":"2026-11-18T14:17:06.712Z","service":"db","level":"INFO","msg":"ROLLBACK tx-91c2","pid":4312,"tx":"tx-91c2"}
+{"id":"db-0016","ts":"2026-11-18T14:17:10.951Z","service":"db","level":"INFO","msg":"COMMIT tx-55aa","pid":4312,"tx":"tx-55aa","duration_ms":12539}
+{"id":"db-0017","ts":"2026-11-18T14:24:12.330Z","service":"db","level":"ERROR","msg":"deadlock detected","pid":910,"tx":"tx-9aa0","application_name":"reporting"}
+{"id":"db-0018","ts":"2026-11-18T14:24:12.331Z","service":"db","level":"ERROR","msg":"deadlock detail: process 910 waits for ShareLock on transaction 88214; blocked by process 911","pid":910,"tx":"tx-9aa0","blocker_tx":"tx-9aa1"}
+{"id":"db-0019","ts":"2026-11-18T14:24:12.332Z","service":"db","level":"ERROR","msg":"deadlock detail: process 911 waits for ShareLock on transaction 88213; blocked by process 910","pid":911,"tx":"tx-9aa1","blocker_tx":"tx-9aa0"}
+{"id":"db-0020","ts":"2026-11-18T14:24:12.334Z","service":"db","level":"WARN","msg":"deadlock detected; rolling back transaction tx-9aa1","pid":911,"tx":"tx-9aa1"}
+{"id":"db-0021","ts":"2026-11-18T14:24:12.340Z","service":"db","level":"INFO","msg":"ROLLBACK tx-9aa1","pid":911,"tx":"tx-9aa1"}
+{"id":"db-0022","ts":"2026-11-18T14:25:00.210Z","service":"db","level":"INFO","msg":"automatic checkpoint complete: wrote 97 buffers","checkpoint":"checkpoint_14_25"}
+{"id":"db-0023","ts":"2026-11-18T14:26:40.720Z","service":"db","level":"INFO","msg":"execute <unnamed>: SELECT id, status FROM payments WHERE idempotency_key = $1","pid":4312,"tx":"tx-6d10","duration_ms":2.1}
+{"id":"db-0024","ts":"2026-11-18T14:29:30.100Z","service":"db","level":"WARN","msg":"duration: 512.900 ms statement: SELECT count(*) FROM sessions WHERE expires_at < now()","pid":890,"application_name":"janitor"}
+{"id":"db-0025","ts":"2026-11-18T14:29:58.000Z","service":"db","level":"INFO","msg":"checkpoint complete: wrote 12 buffers","checkpoint":"checkpoint_14_29"}

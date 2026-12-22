@@ -1,0 +1,13 @@
+{
+  "name": "bench-task04-underspecified-refinement",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "start": "node src/server.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

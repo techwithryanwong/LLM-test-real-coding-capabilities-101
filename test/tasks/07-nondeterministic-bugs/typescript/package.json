@@ -1,0 +1,12 @@
+{
+  "name": "bench-task07-nondeterministic-bugs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

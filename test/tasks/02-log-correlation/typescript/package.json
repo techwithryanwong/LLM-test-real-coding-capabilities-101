@@ -1,0 +1,13 @@
+{
+  "name": "bench-task02-log-correlation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "diagnose": "node src/cli.ts ../logs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

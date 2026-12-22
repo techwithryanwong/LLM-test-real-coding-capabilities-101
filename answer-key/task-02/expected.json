@@ -1,0 +1,28 @@
+{
+  "incident_request_id": "req-7f3a9c",
+  "terminal_status": 500,
+  "blocking_transaction": "tx-55aa",
+  "failed_transaction": "tx-91c2",
+  "root_cause_concepts": ["carrier API call inside blocking transaction", "row lock on inventory SKU-1042", "statement timeout (1500ms)"],
+  "core_chain_ids": [
+    "app-0013",
+    "app-0014",
+    "app-0015",
+    "web-0015",
+    "app-0018",
+    "db-0013",
+    "db-0014",
+    "app-0020",
+    "app-0021",
+    "web-0016"
+  ],
+  "lock_evidence_ids_any_of": ["app-0014", "db-0011"],
+  "optional_context_ids": ["app-0012", "app-0016", "app-0017", "app-0019", "db-0012", "db-0011"],
+  "min_chain_length": 10,
+  "max_chain_length": 12,
+  "forbidden_examples": ["app-0022", "app-0023", "app-0024", "db-0015", "db-0016", "req-3d21 lines", "metrics exporter", "reporting deadlock tx-9aa0/tx-9aa1 (14:24)", "slow query warnings"],
+  "symptom_only_answer": {
+    "ids": ["app-0021", "web-0016"],
+    "why_wrong": "Stops at the first service that logged 500; ignores the blocking transaction, DB lock wait, and timeout."
+  }
+}

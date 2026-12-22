@@ -1,0 +1,15 @@
+{
+  "name": "bench-task06-environment-config",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@acme/retry": "file:./vendor/acme-retry-2.0.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
