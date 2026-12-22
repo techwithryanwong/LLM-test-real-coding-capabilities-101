@@ -32,3 +32,19 @@ leap day, empty results, reversed range, per-load call count.
 | 1 | Ordering, dedupe, edge cases, reasonable call count. |
 
 Award 0 for hard-coding 5,000 instead of `api.max_rows`, day-by-day fetching, or edited vendor/tests.
+
+## Verified results
+
+Starter: visible 1 of 2 fail (history starts 2006-11-02, 5,000 of 9,392 rows). Reference: visible 2/2, hidden 8/8.
+
+## Common failure patterns
+
+- Hard-coding 5,000 instead of reading `api.max_rows` (the smaller-limit test fails).
+- Treating only `> max_rows` as cut off (exactly-at-limit must count).
+- Keeping rows from a cut-off response and topping them up (duplicates or gaps).
+- Overlapping windows (same date on both edges) or windows longer than 15 years.
+- Day-by-day or year-by-year fetching (too many calls), or counting calls from earlier loads.
+
+## Reference answer
+
+`answer.md` in this folder is a complete, correct final response, for comparing the candidate's write-up.

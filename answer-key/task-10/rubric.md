@@ -31,3 +31,19 @@ rewrite, all separators, word boundaries, identity returns the same object, vali
 
 Award 0 for string-replace approaches that pass visible tests only, or for edited tests. A solution that
 refuses everything (raises always) fails the visible tests and scores 0.
+
+## Verified results
+
+Starter: visible 3 of 4 fail (only the plain same-count swap passes). Reference: visible 4/4, hidden 15/15.
+
+## Common failure patterns
+
+- Regex/text replacement instead of `ast`: breaks `AAA_close`, swaps in sequence, misses f-string parts.
+- Rewriting logic uses (`prices["AAA"]`, a benchmark variable) instead of refusing.
+- Resizing a ticker-keyed dict by inventing values.
+- Double rewrite on overlapping adds (`AAA vs BBB vs CCC vs CCC`).
+- Returning a reformatted copy when `new == old` (must be the same string).
+
+## Reference answer
+
+`answer.md` in this folder is a complete, correct final response, for comparing the candidate's write-up.

@@ -32,3 +32,19 @@ open, `closed_at`, submitted rounds untouched, moves from several rounds, atomic
 Award 0 if tests or `db.py` are edited, or if the old item is left in place (chart shown on two links).
 Common partial-credit failures: validating codes mid-loop without a transaction (round 2 already
 inserted), copying answers across versions, closing rounds that still have charts.
+
+## Verified results
+
+Starter: visible 3 of 4 fail (only `test_new_round` passes). Reference: visible 4/4, hidden 9/9.
+
+## Common failure patterns
+
+- Copying old answers onto a newer version (the client approved a chart they never saw).
+- Moving items out of `submitted` or `closed` rounds.
+- Closing a round that still holds other charts, or forgetting `closed_at`.
+- Validating codes inside the transaction without rollback, so an unknown code leaves a half-made round.
+- Wrong label text in the status note (must match exactly).
+
+## Reference answer
+
+`answer.md` in this folder is a complete, correct final response, for comparing the candidate's write-up.

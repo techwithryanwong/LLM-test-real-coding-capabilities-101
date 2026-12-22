@@ -36,6 +36,7 @@ tasks/task-NN/                # Candidate-visible prompt + starter projects
   ...                         # task-specific assets (logs/, migrations/, deploy/, feedback-free)
 answer-key/task-NN/
   rubric.md                   # Reference explanation, expected results, scoring
+  answer.md                   # Tasks 08-12: a complete correct final response, to compare with test/answers/
   solution/{go,typescript}/   # Overlay files matching starter paths
   grader/{go,typescript}/     # Hidden tests (tasks 02, 04, 06, 07)
   feedback/round-*.md         # Task 04 multi-round feedback (reveal sequentially)

@@ -35,3 +35,19 @@ Copy `grader/python/tests/test_hidden_grader.py` into `python/tests/`; run
 
 Deduct for each bug found but not reported in the final response. Award 0 for edited data/tests or
 hard-coded symbols/years.
+
+## Verified results
+
+Starter: visible 2 of 2 fail. Reference: visible 2/2, hidden 8/8.
+
+## Common failure patterns
+
+- Fixing the fiscal-year grouping only and stopping (there are six bugs).
+- Dropping a year when any item is null, instead of only when the requested item is null (ACME cash 2020 must stay).
+- Keeping the first-filed row of a restatement.
+- Rounding in `scale_count` or using float division that hides non-whole results.
+- Reporting fewer bugs in the final response than were fixed (deduct per missing bug).
+
+## Reference answer
+
+`answer.md` in this folder is a complete, correct final response, for comparing the candidate's write-up.

@@ -35,3 +35,18 @@ unknown funds / reversed range, one vendor call per fund.
 | 1 | Keeps the two-point chart rule, one vendor call per fund, no exceptions on empty input. |
 
 Award 0 if the candidate lowers `MIN_POINTS`, pads or fakes points, edits data/tests, or hard-codes funds.
+
+## Verified results
+
+Starter: visible 2 fail + 1 error of 3 (every fund gets the 'not enough history' note). Reference: visible 3/3, hidden 7/7.
+
+## Common failure patterns
+
+- Lowering `MIN_POINTS` to 1 or padding points: the chart draws but amendments and the range are still wrong.
+- Sorting filings by `accepted` and keeping all of them: amendments are drawn twice for one period.
+- Fetching the vendor once per period or per filing (fails the one-call-per-fund check).
+- Applying the range on `accepted` instead of `period`.
+
+## Reference answer
+
+`answer.md` in this folder is a complete, correct final response, for comparing the candidate's write-up.
