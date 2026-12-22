@@ -64,6 +64,11 @@ Seven weakness categories, each with a Go and a TypeScript variant of the same p
 | 05 | `test/tasks/05-cross-layer-changes` | Cross-layer feature edit: model → API → store → UI escaping |
 | 06 | `test/tasks/06-environment-config` | Dependency version drift + environment variable drift |
 | 07 | `test/tasks/07-nondeterministic-bugs` | Cache/replica interleaving race made deterministic with gates |
+| 08 | `test/tasks/08-history-range-debugging` | Silent data loss across loader → metrics → chart (Python) |
+| 09 | `test/tasks/09-review-round-carryover` | Stateful SQLite feature: move review items between rounds, atomic (Python) |
+| 10 | `test/tasks/10-saved-code-ticker-rewrite` | AST rewrite of saved code, refuse when unsafe (Python) |
+| 11 | `test/tasks/11-quarterly-to-annual-bugs` | Six planted data-correctness bugs: fiscal years, restatements, rescaling (Python) |
+| 12 | `test/tasks/12-silent-row-cap` | Vendor silently caps rows; windowed fetch with cut-off detection (Python) |
 
 ## Repository layout
 
