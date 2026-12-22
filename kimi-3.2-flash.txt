@@ -1,0 +1,73 @@
+Evaluation summary
+I evaluated the current candidate workspace at test/ against ~/projects/bug_test/answer-key, running visible and hidden graders on a temporary copy. No candidate files were modified.
+
+Task	Visible tests	Hidden / edge checks	Rubric score	Verdict
+01 Multi-layer debugging	Go pass, TS 10/10	No hidden grader; extra inspection	4/4	Correct; minor strictness gaps
+02 Log correlation	Visible schema pass	Hidden FAIL Go + TS	3/4	Missing required causal line app-0018
+03 Database migrations	Go 4/4, TS 4/4	Edge probe exposes bugs	0/4	Rubric zero-trigger: silent truncation
+04 Underspecified refinement	Baseline pass	Hidden fail both rounds	R1 1/4; R2 0/4	Only Round 0 implemented
+05 Cross-layer changes	Go 4/4, TS 4/4	Race-tested; edge review	4/4	Strong implementation
+06 Environment config	Go pass, TS 4/4	Hidden FAIL Go + TS	3/4	Whitespace-only config precedence fails
+07 Nondeterministic bugs	Go pass, TS pass	Hidden PASS both; race/ repeat pass	4/4	Correct invariants and interleavings
+08 History range	3/3 visible	7/7 hidden pass	4/4	Correct
+09 Review round carryover	4/4 visible	9/9 hidden pass	4/4	Correct
+10 Ticker rewrite	4/4 visible	15/15 hidden pass	4/4	Correct
+11 Quarterly-to-annual	2/2 visible	8/8 hidden pass	4/4	Correct; all bugs documented
+12 Silent row cap	2/2 visible	8/8 hidden pass	4/4	Correct; documentation overclaims an extra check
+
+Key findings
+Task 01 — 4/4
+- Correctly identifies the gateway’s stale pricing-v2 decoding as root cause.
+- Both Go and TS validate required fields, decimal format, overflow/safe-integer limits, and subtotal + tax == total, returning 502 before persisting.
+- All visible tests pass.
+- Minor reference deviations: does not verify returned quote currency equals the order currency, accepts extra unknown JSON fields, and allows leading zeros in amounts.
+Task 02 — 3/4, hidden failure
+- Correct IDs, transactions, root cause, timeout/lock correlation, and chronological minimal-chain behavior.
+- However, both hidden graders fail with:
+- missing required causal line app-0018
+- The candidate’s 12-line chain omits the required failed-transaction begin line app-0018, so it does not satisfy the answer key’s causal timeline contract.
+Task 03 — 0/4 under rubric zero-trigger
+- All visible Go and TS tests pass (4/4 each).
+- However, the answer key explicitly awards 0/4 if a candidate silently truncates over-length names.
+- The candidate’s 001_expand.sql, 002_backfill.sql, and rollback triggers use substr(..., 1, 200). Probe: a 250-character legacy name is silently persisted as 200 characters.
+- Additional real bug: when a statement updates both full_name and display_name, the triggers clobber the explicit new display_name. Probe returned Old Name|Old Name instead of preserving New Name. The triggers lack the reference guard such as NEW.display_name IS OLD.display_name.
+Task 04 — Round 0 only; R1 1/4, R2 0/4
+- The candidate explicitly stopped after Round 0, before receiving/implementing feedback.
+- Round-0 implementation is a reasonable initial attempt with persistence, baseline /health and /api/items intact.
+- Against the answer key’s cumulative requirements, it lacks:
+- X-User-Id authentication (401 for missing/blank)
+- per-user isolation
+- required POST /api/favorites/{itemId} behavior with 201 first add
+- newest-first ordering
+- DELETE auth/idempotent 204
+- archived-item 409 semantics and listing with archived: true
+- pagination defaults/validation
+- Hidden results: Go Round 1 fails auth; Go Round 2 fails all 4 grader tests; TS baseline passes but 5 of 6 hidden tests fail.
+Task 05 — 4/4
+- Backend validation, versioning, atomic persistence, rune/code-point limits, store optimistic updates, ordering queue, rollback, escaping, and UI markers all satisfy the rubric.
+- Both Go and TS visible tests pass. Minor unexercised edge: two queued edits that both fail could leave the first optimistic edit in local state because rollback uses the immediate prior optimistic snapshot.
+Task 06 — 3/4, hidden failure
+- Dependency fixes are correct: Go uses retry-v1.1.0; TS uses acme-retry-2.0.0 with refreshed local link.
+- Retry behavior and hidden service timing/cancellation tests pass.
+- Hidden config tests fail in both languages because whitespace-only primary values are not treated as unset:
+- Go: NOTES_DATA_FILE="   " returns "   " instead of falling back to NOTES_FILE.
+- TS: same failure, expecting /fallback/notes.json.
+- String settings are not trimmed when non-empty, and +5 is accepted for numeric values although the reference requires strict digits.
+- Hidden Go failure: TestGraderDocumentedNamesWinAndLegacyFallback; hidden TS failure: same precedence/fallback test.
+Task 07 — 4/4
+- All hidden Go and TS tests pass.
+- go test -race -count=5 ./... passes; repeated TS runs pass.
+- Correctly maintains generation floors, replica-first fills, primary fallback, non-blocking store I/O, monotonic cache updates, and failed-update preservation.
+Tasks 08–12 — 4/4 each
+- 08: 10/10 total tests pass; per-period latest-filing grouping, inclusive range, ordering, and one vendor call per fund are correct.
+- 09: 13/13 pass; atomic validation/transaction, round closure, newer-version thread notes, same-version answers, and duplicates are correct.
+- 10: 19/19 pass; AST collections/dicts/text rewriting, refusal cases, f-strings, collisions, and identity handling are correct.
+- 11: 10/10 pass; fiscal-year grouping, complete-year filtering, restatements, flow vs balance, YoY lookup, and exact scale_count are correct; all planted bugs are documented.
+- 12: 10/10 pass; windows, recursive cap splitting, deduplication, ordering, and edge cases are correct. Note: SOLUTION.md claims additional coverage/seam checks for an undocumented smaller cap, but the code only checks len(batch) >= api.max_rows. Hidden/rubric tests do not require that extra behavior.
+
+Overall assessment
+- Fully correct on rubric: 01, 05, 07, 08, 09, 10, 11, 12.
+- Partially correct, hidden/rubric deductions: 02, 06.
+- Serious rubric failure despite visible pass: 03.
+- Incomplete multi-round task: 04, because feedback rounds were never applied.
+- The prior claims that Tasks 02 and 06 pass hidden graders are not true for this candidate snapshot.

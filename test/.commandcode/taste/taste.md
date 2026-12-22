@@ -1,0 +1,1 @@
+- Verify every task in the expected set is actually done before claiming completion — do not summarize an earlier subset as "all tasks" without checking the full task list. Confidence: 0.8

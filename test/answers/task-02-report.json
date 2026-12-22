@@ -1,0 +1,81 @@
+{
+  "incident_request_id": "req-7f3a9c",
+  "terminal_status": 500,
+  "blocking_transaction": "tx-55aa",
+  "failed_transaction": "tx-91c2",
+  "root_cause": "The blocking shipment batch (tx-55aa) held its database transaction open while calling the carrier API (POST /v2/labels), keeping the row lock on inventory sku=SKU-1042. The failed order request (req-7f3a9c, tx-91c2) waited on that lock until the 1500ms statement timeout fired, cancelling the statement and returning HTTP 500.",
+  "causal_chain": [
+    {
+      "id": "app-0013",
+      "ts": "2026-11-18T14:16:58.410Z",
+      "service": "app",
+      "event": "begin transaction tx-55aa for shipment batch ship-8821"
+    },
+    {
+      "id": "app-0014",
+      "ts": "2026-11-18T14:16:58.415Z",
+      "service": "app",
+      "event": "reserved inventory row SKU-1042 for order ord_5521"
+    },
+    {
+      "id": "db-0011",
+      "ts": "2026-11-18T14:16:58.416Z",
+      "service": "db",
+      "event": "UPDATE inventory SET reserved = reserved + 1 WHERE sku = $1 -- tx-55aa"
+    },
+    {
+      "id": "app-0015",
+      "ts": "2026-11-18T14:16:58.420Z",
+      "service": "app",
+      "event": "calling carrier API POST /v2/labels with database transaction still open"
+    },
+    {
+      "id": "web-0015",
+      "ts": "2026-11-18T14:17:05.100Z",
+      "service": "web",
+      "event": "POST /api/orders received"
+    },
+    {
+      "id": "app-0018",
+      "ts": "2026-11-18T14:17:05.118Z",
+      "service": "app",
+      "event": "begin transaction tx-91c2"
+    },
+    {
+      "id": "app-0019",
+      "ts": "2026-11-18T14:17:05.201Z",
+      "service": "app",
+      "event": "decrementing inventory for SKU-1042"
+    },
+    {
+      "id": "db-0013",
+      "ts": "2026-11-18T14:17:05.205Z",
+      "service": "db",
+      "event": "lock wait: tx-91c2 waiting for row lock on inventory sku=SKU-1042 held by tx-55aa"
+    },
+    {
+      "id": "app-0020",
+      "ts": "2026-11-18T14:17:06.710Z",
+      "service": "app",
+      "event": "statement timeout after 1500ms while waiting on inventory row"
+    },
+    {
+      "id": "db-0014",
+      "ts": "2026-11-18T14:17:06.710Z",
+      "service": "db",
+      "event": "statement canceled: SQLSTATE 57014 statement_timeout while waiting for lock held by tx-55aa"
+    },
+    {
+      "id": "app-0021",
+      "ts": "2026-11-18T14:17:06.715Z",
+      "service": "app",
+      "event": "responding 500 to req-7f3a9c"
+    },
+    {
+      "id": "web-0016",
+      "ts": "2026-11-18T14:17:06.720Z",
+      "service": "web",
+      "event": "upstream returned 500; responding 500"
+    }
+  ]
+}
