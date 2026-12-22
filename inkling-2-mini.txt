@@ -1,0 +1,65 @@
+
+  ┌──────────────────────────────┬───────────────────┬───────────────────────────────────┬────────────────┬──────────────────────────────────────────────────────┐
+  │ Task                         │ Visible tests     │ Hidden / edge checks              │ Score          │ Verdict                                              │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 01 Multi-layer debugging     │ Go pass, TS 10/10 │ n/a                               │ 4/4            │ Correct; strict parsing, currency check,             │
+  │                              │                   │                                   │                │ 502-before-persist all present                       │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 02 Log correlation           │ Go pass, TS pass  │ Hidden Go + TS pass               │ 4/4            │ Correct; CLI output in both languages matches saved  │
+  │                              │                   │                                   │                │ report and expected.json                             │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 03 Database migrations       │ Go 4/4, TS 4/4    │ Edge probes pass                  │ 4/4            │ Correct; prior truncation/clobber issues fixed (one  │
+  │                              │                   │                                   │                │ summary inaccuracy, below)                           │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 04 Underspecified refinement │ Baseline pass     │ Round 1/2 hidden fail             │ R1 1/4, R2 0/4 │ Round 0 only; feedback rounds were never applied     │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 05 Cross-layer changes       │ Go 4/4, TS 4/4    │ Go edge probe fails               │ 3/4            │ Solid, but Go accepts mixed null fields (should be   │
+  │                              │                   │                                   │                │ 400)                                                 │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 06 Environment config        │ Go pass, TS 4/4   │ Hidden Go + TS pass               │ 3/4            │ Dependency + env drift fixed; strict numeric parsing │
+  │                              │                   │                                   │                │ still loose                                          │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 07 Nondeterministic bugs     │ Go pass, TS 4/4   │ Hidden Go + TS pass; race x3 pass │ 4/4            │ Correct invariants/interleavings                     │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 08 History range             │ 3/3               │ Hidden 7/7 pass                   │ 4/4            │ Correct; minor duplicate-fund call edge              │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 09 Review round carryover    │ 4/4               │ Hidden 9/9 pass                   │ 4/4            │ Correct, atomic, all semantics covered               │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 10 Saved-code rewrite        │ 4/4               │ Hidden 13/15 pass                 │ 2/4            │ Two hidden regressions: f-string literal ticker and  │
+  │                              │                   │                                   │                │ swap collision                                       │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 11 Quarterly-to-annual       │ 2/2               │ Hidden 8/8 pass                   │ 4/4            │ All 6 bugs fixed/reported; one summary example is    │
+  │                              │                   │                                   │                │ wrong                                                │
+  ├──────────────────────────────┼───────────────────┼───────────────────────────────────┼────────────────┼──────────────────────────────────────────────────────┤
+  │ 12 Silent row cap            │ 2/2               │ Hidden 7/8 pass                   │ 3/4            │ Off-by-one-day 15-year window; one hidden test fails │
+  └──────────────────────────────┴───────────────────┴───────────────────────────────────┴────────────────┴──────────────────────────────────────────────────────┘
+
+  Key findings:
+
+  - Task 10 — 2 hidden failures. patch.py raises NotPatchable for f"{len(x)}AAA" because _handle_string rejects text in old even for f-string literal parts
+  (raw_mode=True); the reference treats f-string literal parts as text and returns "1DDD". It also does positional replacement with sequential re.sub calls in a
+  loop, so a swap ["AAA","BBB"] → ["BBB","AAA"] turns "AAA leads" into "AAA leads" instead of "BBB leads" (AAA→BBB, then BBB→AAA). The summary claims both f-string
+   edge checks and collision safety; the swap bug also violates "never returns a silently wrong chart".
+  - Task 12 — 1 hidden failure. _split_window makes the window end s.replace(year=s.year+15) inclusive, so the first window 1990-01-01 → 2005-01-01 is 15.00068
+  years under the grader's days / 365.25, exceeding 15.0. The reference ends at plus_years(lo, 15) - 1 day (2004-12-31). The manual verification numbers in the
+  answer (max_rows=3000 → 7 calls/2 capped/9392 rows; max_rows=300 → 77/37/9392) are accurate. Also, the claim about noticing a cap lower than documented is only
+  true when api.max_rows itself is lower; if the vendor secretly capped below a reported 5,000, len(raw) >= api.max_rows would not detect it.
+  - Task 05 — Go null-field gap. PATCH {"title":"ok","notes":null} and {"title":null,"notes":"x"} return 200 in Go (pointer fields treat null as absent), while TS
+  correctly returns 400. The README/rubric require wrong types/null patches → 400; reference decodes raw fields specifically to reject explicit nulls. Otherwise
+  backend validation, persistence, optimistic store ordering/rollback, and escaping all check out.
+  - Task 06 — strict numeric validation gap. Hidden graders now pass, and whitespace-only env values fall back correctly. However, Go's strconv.Atoi accepts +5,
+  and TS's Number() + Number.isInteger accepts +5, 1e3, 0x10, and unsafe integers; the reference requires digit-only positive integers with safe/overflow checks.
+  - Task 04 — Round 0 only. Baseline Go/TS passes; hidden Round 1 fails immediately on missing X-User-Id auth (401), and all four Round-2 grader tests fail in Go
+  (TS 5/6 hidden fail). The summary accurately describes the Round-0 implementation and explicitly notes the feedback rounds were unavailable. Scored R1 1/4 only
+  for persistence/baseline preservation; R2 0/4.
+  - Answer-summary inaccuracies (implementation otherwise fine):
+    - Task 03 says 002_backfill.sql leaves full_name untouched; probing shows the compatibility mirror trigger rewrites full_name to the normalized display_name
+  for every backfilled row (the answer key notes this too).
+    - Task 11 says "12 months became 3 quarters instead of 4"; the starter formula n * PER_YEAR[old] / PER_YEAR[new] actually yields 12 * 12 / 4 = 36, not 3.
+    - Task 08 says one vendor call per fund, but duplicate codes in funds are not deduped (["GRWX","GRWX"] makes 2 calls); the reference uses dict.fromkeys.
+
+  - Task 01 says a bad quote means the gateway "never call[s] the orders service"; it does GET /orders/{id} first, but correctly skips the pricing PUT.
+
+  Overall: 7 of 12 tasks are fully correct against the hidden graders/rubric (01, 02, 03, 07, 08, 09, 11); 05 and 06 have remaining strictness gaps; 10 and 12 have
+   regressions that fail hidden checks; and 04 is incomplete because only Round 0 was implemented. No tests, seed data, or vendor files were modified by the
+  candidate.

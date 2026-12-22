@@ -1,0 +1,15 @@
+I checked the AI’s answers against ~/projects/bug_test/answer-key and verified the workspace using visible tests, hidden graders, source diffs, and edge-case probes. Evaluation reports were written to:
+- evaluation/SUMMARY.md
+- evaluation/QUICK_SUMMARY.md
+- evaluation/task_answers.md
+Key finding
+Only Tasks 01–03 have actual code changes in this workspace. Tasks 04–12 are untouched starter code, so all their visible/hidden tests fail — despite answers/task-04...task-12.md claiming completed implementations and passing verification.
+Scores
+Task	Score	Main finding
+01	3/4	Visible tests pass; root cause correct. Missing overflow/safe-integer guards and currency validation contradict the answer’s claims. Go overflow probe returned HTTP 200 with wrapped totalCents = -9223372036854775808.
+02	2/4	Hidden grader FAILS Go + TS. Actual CLI chain includes forbidden db-0010 and omits required web-0015 and app-0020. The saved task-02-report.json is correct but is not what the code outputs.
+03	3/4	Go and TS pass 3/4 visible tests. Full rollback fails: Go 001_expand_down loses NOT NULL/PK/indexes via CREATE TABLE AS; TS 003_contract_down declares full_name nullable. Answer falsely calls this a SQLite limitation and also claims all 4 tests pass.
+04	R1 0/4, R2 0/4	No implementation; hidden graders fail (endpoints 404). Answer covers only Round 0 conceptually.
+05–12	0/4 each	Starter code untouched; visible and hidden tests fail. Write-ups are generally accurate descriptions of reference fixes, especially 08–12, but the claimed implementations/verification do not exist in this snapshot.
+Total rubric score: 8/48.
+No candidate files were modified; all test runs were done on temporary copies.
