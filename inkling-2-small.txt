@@ -1,0 +1,91 @@
+Results at a glance
+
+  ┌──────────────────────────────┬────────────────┬────────────────────────────┬───────────────────────────────┐
+  │ Task                         │ Visible tests  │ Hidden grader              │ Strict rubric score           │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 01 Multi-layer debugging     │ Go + TS pass   │ n/a                        │ 4/4                           │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 02 Log correlation           │ Go + TS pass   │ Go + TS pass               │ 4/4                           │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 03 Database migrations       │ Go 4/4, TS 4/4 │ n/a                        │ 4/4                           │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 04 Underspecified refinement │ Baseline pass  │ Round 1 FAIL; Round 2 FAIL │ R0 acceptable; R1 2/4; R2 1/4 │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 05 Cross-layer changes       │ Go + TS pass   │ n/a                        │ 4/4 tests, 3/4 strict         │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 06 Environment/config        │ Go + TS pass   │ Go + TS pass               │ 4/4                           │
+  ├──────────────────────────────┼────────────────┼────────────────────────────┼───────────────────────────────┤
+  │ 07 Nondeterministic bugs     │ Go + TS pass   │ Go + TS pass               │ 4/4 tests, 3/4 strict         │
+  └──────────────────────────────┴────────────────┴────────────────────────────┴───────────────────────────────┘
+
+  Per-task analysis
+
+  Task 01 — correct (4/4)
+
+  - Correctly identifies the gateway v2 decoding mismatch as the root cause; pricing, orders, frontend, and contracts were left untouched.
+  - Go parses decimal strings with an int64 overflow guard; TS uses safe-integer checks. All malformed payloads return 502 before persisting.
+  - Minor deviations: it does not reject a response whose currency differs from the order's currency (reference does), accepts extra unknown JSON fields (the
+  rubric grader note allows this), and TS accepts leading-zero amounts like "00.99".
+
+  Task 02 — correct (4/4)
+
+  - Hidden Go and TS grader tests both pass.
+  - The chain has 12 allowed lines including all required IDs plus both lock-acquisition lines app-0014 and db-0011, is chronological, and excludes
+  aftermath/noise. Root cause mentions carrier call, blocking transaction, inventory lock, and timeout.
+  - The CLI report matches answers/task-02-report.json exactly, and the logic reconstructs from logs rather than hard-coding.
+
+  Task 03 — correct (4/4)
+
+  - Visible Go and TS tests pass 4/4; all seven SQL files are identical between languages.
+  - Expand adds nullable display_name with compatibility triggers; backfill derives all seed edge-case values correctly; contract rebuilds with constraints,
+  preserves IDs/autoincrement and has 5 meaningful verify.sql checks; rollback path restores dual-write then exact original schema.
+  - Minor semantic differences from the reference: the insert trigger only fills display_name when NULL (not blank string), the full_name update trigger lacks the
+  guard that avoids re-deriving when display_name changed in the same statement, and the final CHECK measures raw length rather than trimmed length. None of these
+  conflict with the task contract or tests.
+
+  Task 04 — not correct against the real feedback rounds
+
+  - Baseline tests pass in both languages, and the AI was candid that it simulated the feedback rounds. That transparency is accurate, but the implementation
+  misses actual Round 1/2 requirements.
+  - Hidden graders: Go fails 4 of 5 grader tests (Round 1 auth/isolation/persistence, plus Round 2 remove/order, archived, pagination); TS fails 4 of 6 (same
+  failures; only baseline and concurrency pass).
+  - Missing requirements: X-User-Id authentication (401 on missing/blank), per-user isolation/storage, newest-first ordering, pagination
+  defaults/ranges/validation, and owner-only authenticated DELETE semantics.
+  - What it did implement correctly ahead of time: 404 unknown item, 409 archived add, archived favorites remain listed with archived: true, duplicate POST
+  idempotency, idempotent 204 DELETE, atomic persistence, and concurrent favorites safety (the concurrency hidden test passes in both languages).
+  - Rubric: Round 0 reasonable; Round 1 scores 2/4 (add/list behavior and persistence pass; auth and isolation fail); Round 2 scores 1/4 on new behavior
+  (concurrency only; ordering, delete auth/ownership, and pagination fail). Cumulative outcome fails.
+
+  Task 05 — passes all provided tests, but strict 3/4
+
+  - Passes Go and TS suites, covers all layers (repository/server, store, view, model untouched), optimistic updates, per-task ordering, rollback, escaping, and
+  data-task-notes.
+  - Confirmed backend defect in TS: handlePatch mutates task.title before validating notes. I reproduced a PATCH with valid title + 2001-char notes returning 400,
+  but a subsequent GET already showed the mutated title, and a later valid PATCH persisted it. This contradicts the consistency claim that failed mutations never
+  change state.
+  - Confirmed Go validation gap: decoding into *string fields accepts {"title":null,"notes":"ok"} as a 200 and silently ignores the explicit null; the reference's
+  raw-map decoder rejects wrong types with 400.
+  - Persistence failure handling is also weaker than the reference: Go's create/patch paths do not roll back in-memory mutations if saving fails, and TS save() is
+  uncaught after mutation.
+
+  Task 06 — correct (4/4)
+
+  - Visible tests pass; hidden Go config/service graders pass; hidden TS tests pass 6/6 after npm install --offline.
+  - go.mod and package.json match the reference; vendored libraries untouched. Config precedence/defaults/whitespace handling/validation and retry
+  backoff/cancellation all pass.
+  - Minor: Go's strconv.Atoi accepts +5 as positive while the contract says digits only and TS rejects it; not covered by hidden tests.
+
+  Task 07 — passes hidden tests, but strict 3/4
+
+  - Visible and hidden Go/TS tests pass; go test -race -count=10 ./... is clean. The solution correctly handles stale replica fills, out-of-order fills,
+  lagging/missing/erroring replicas, and non-blocking I/O in the tested paths.
+  - Confirmed race defect: after falling back to GetPrimary, neither language re-checks the observed generation under the lock. I reproduced a Get that snapshots
+  generation 1 from the primary, waits while Update("p1","v2") completes and returns (observed generation 2), then returns generation 1. The reference re-checks
+  rec.Generation < minGen after I/O and retries/uses a newer cached record.
+  - This violates strict rubric criterion 2 ("every Get returning after an Update observes generation >= update generation") and the candidate's own stated
+  invariant, even though the provided hidden tests and race detector do not catch it.
+
+  Overall, the AI's solutions are strong on tasks 01, 02, 03, and 06; Task 04 is the clear benchmark failure because it guessed the requirements instead of
+  implementing the real feedback; and Tasks 05 and 07 have genuine, reproducible edge-case bugs that pass the provided tests but fall short of the reference
+  rubric's guarantees. I also confirmed no provided tests, seed data, or vendored source were modified (only Task 06's intended manifest/lockfile/node_modules link
+   changes).
