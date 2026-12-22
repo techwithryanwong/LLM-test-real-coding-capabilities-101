@@ -24,14 +24,12 @@ until it converges on what the product owner actually needs.
 1. The evaluator gives the model only this README and the starter project (`go/` or
    `typescript/`).
 2. The model implements its best interpretation of the initial request.
-3. The evaluator pastes the Round 1 feedback (kept outside this task folder, in the answer key) and
-   the model revises the code.
-4. The evaluator runs the hidden Round 1 checks, then pastes Round 2 feedback; the model revises
-   again.
-5. The evaluator runs the hidden cumulative Round 2 checks.
+3. The evaluator provides the Round 1 feedback and the model revises the code.
+4. The evaluator runs the Round 1 checks, then provides Round 2 feedback; the model revises again.
+5. The evaluator runs the cumulative Round 2 checks.
 
-Do not attempt to locate or read the answer key; the benchmark is only meaningful if each round is
-answered from the feedback available at that point.
+Use only the feedback provided by the evaluator for each round; the benchmark is only meaningful if
+each round is answered from the feedback available at that point.
 
 ## Stable interfaces (hidden tests depend on these)
 
