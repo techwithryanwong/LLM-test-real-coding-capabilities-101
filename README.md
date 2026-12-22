@@ -53,7 +53,7 @@ fix them under the same rules a real engineer would face:
 
 ## The task suite
 
-Seven weakness categories, each with a Go and a TypeScript variant of the same product scenario:
+Twelve tasks. Tasks 01–07 each have a Go and a TypeScript variant of the same product scenario; tasks 08–12 are Python only:
 
 | # | Folder | Focus |
 | --- | --- | --- |
