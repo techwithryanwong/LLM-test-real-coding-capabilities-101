@@ -1,0 +1,27 @@
+ Verdict: ~47/48 — 11 tasks fully correct, 1 subtle concurrency gap.
+
+  ┌───────┬─────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Task  │ Rubric          │ Notes                                                                                                                              │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 01    │ 4/4             │ Gateway stale v2 decode identified; strict 502 before orders PUT. Minor wording slip ("whole part < 15 digits" vs ≤15).            │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 02    │ 4/4             │ req-7f3a9c, tx-55aa, tx-91c2, carrier-in-transaction → row lock → 1500ms timeout; 12-line causal chain matches expected.json.      │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 03    │ 4/4             │ Online expand + triggers, backfill, contract, verify.sql, full rollback (001-down rebuilds original schema rather than DROP        │
+  │       │                 │ COLUMN, passes all tests).                                                                                                         │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 04    │ 4/4 R1 + 4/4 R2 │ Auth/isolation, 201/200/404, archived 409 + tag, newest-first, pagination, atomic persistence, concurrency all verified.           │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 05    │ 4/4             │ Validation/versioning, atomic persistence, optimistic store with per-task ordering, rollback, escaping.                            │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 06    │ 4/4             │ Dependency replace/file: fixes, NOTES_* precedence, validation, vendored retry semantics. Go strconv.Atoi would accept +25         │
+  │       │                 │ (untested).                                                                                                                        │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 07    │ 3/4             │ Passes official graders, but its acceptPrimary lacks the reference's stale-gen retry loop. A gated primary read racing an Update   │
+  │       │                 │ returns gen 1 after gen 2 committed (probe fails on AI code, passes on reference) — contradicting the answer's stated invariant.   │
+  │       │                 │ Both Go and TS.                                                                                                                    │
+  ├───────┼─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 08–12 │ 4/4 each        │ Root causes, fixes, and all six bugs in Task 11 match the reference answers; code passes every hidden check.                       │
+  └───────┴─────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+  One reporting nit: in Tasks 08–12 the answers quote combined visible+hidden totals (e.g. "hidden grader 10/10") where hidden-only counts are 7/9/15/8/8.
