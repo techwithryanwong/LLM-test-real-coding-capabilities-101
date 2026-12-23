@@ -1,0 +1,57 @@
+Score summary
+
+  ┌────┬───────────────────────┬───────────────────┬───────────────────────────────┬────────────────┬────────────────────────────────────────────────────┐
+  │ #  │ Task                  │ Visible           │ Hidden / probes               │ Score          │ Main finding                                       │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 01 │ Multi-layer debugging │ Go pass, TS 10/10 │ probes pass                   │ 4/4            │ Correct                                            │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 02 │ Log correlation       │ pass              │ FAIL Go + TS                  │ 3/4            │ Missing required app-0020                          │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 03 │ DB migrations         │ 4/4 Go + TS       │ probes pass                   │ 4/4            │ Correct                                            │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 04 │ Refinement            │ baseline pass     │ R1 pass; R2 FAIL Go + TS      │ R1 4/4, R2 3/4 │ ?limit= / ?offset= return 200, not 400             │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 05 │ Cross-layer changes   │ 4/4 Go + TS       │ probe fails TS                │ 3/4            │ Rejected PATCH leaks partial mutation in TS        │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 06 │ Environment config    │ Go pass, TS 4/4   │ hidden pass Go + TS           │ 4/4            │ Correct                                            │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 07 │ Nondeterministic bugs │ Go pass, TS 4/4   │ hidden pass; probe fails both │ 3/4            │ Stale read when Update races with primary fallback │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 08 │ History range         │ 3/3               │ hidden 7/7                    │ 4/4            │ Correct (minor duplicate-fund edge)                │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 09 │ Review rounds         │ 4/4               │ hidden 9/9                    │ 4/4            │ Correct                                            │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 10 │ Ticker rewrite        │ 4/4               │ hidden 14/15                  │ 3/4            │ f-string literal ticker refused incorrectly        │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 11 │ Quarterly→annual      │ 2/2               │ hidden 8/8                    │ 4/4            │ Correct (one wrong example in write-up)            │
+  ├────┼───────────────────────┼───────────────────┼───────────────────────────────┼────────────────┼────────────────────────────────────────────────────┤
+  │ 12 │ Silent row cap        │ 2/2               │ hidden 8/8                    │ 4/4            │ Correct                                            │
+  └────┴───────────────────────┴───────────────────┴───────────────────────────────┴────────────────┴────────────────────────────────────────────────────┘
+
+  Total: 43/48 final-round (47/52 counting Task 04's R1 and R2 separately). All visible tests pass, and no tests, seeds, logs, or vendor files were modified.
+
+  Key issues found
+
+  - Task 02 (3/4) — Both hidden graders fail: missing required causal line app-0020. The candidate's 12-line chain includes optional lines (app-0016, app-0019,
+  both app-0014 and db-0011) but omits the app's "statement timeout after 1500ms" line; the root cause text and saved JSON otherwise match the CLI output and
+  expected facts.
+  - Task 04 (R1 4/4, R2 3/4) — Round 1 hidden tests pass in Go and TS. Round 2 fails both: GET /api/favorites?limit= and ?offset= return 200 with defaults instead
+  of 400. This contradicts the round-2 feedback ("Invalid values (non-integers, empty, …) return 400") and the answer's own claim.
+  - Task 05 (3/4) — In the TS backend, PATCH mutates task.title before validating notes/done. A rejected mixed patch ({"title":"Leaked","notes":"<2001 chars>"})
+  returns 400 but leaves the title changed in memory, and a later valid PATCH persists it. Go validates all fields first and is correct. This contradicts the
+  answer's "a rejected PATCH never changes any state".
+  - Task 07 (3/4) — Hidden graders and race/repeat runs pass, but a deterministic probe shows both Go and TS return a stale generation when an Update completes
+  while a Get's primary-fallback read is in flight: Update returns gen 2, then the in-flight Get returns gen 1. The reference retries and returns gen 2. This
+  violates required behavior #2.
+  - Task 10 (3/4) — Hidden grader 14/15: patch raises NotPatchable("code depends on ticker 'AAA'") for f"{len(x)}AAA", while the contract says f-string literal
+  parts are text and the expected result is "1DDD". Also, ticker-keyed dict values aren't visited, so {"AAA": "buy AAA"} → {'DDD': 'buy AAA'} instead of
+  rewriting/refusing like the reference.
+  - Minor write-up inaccuracies
+    - Task 08: duplicate fund codes are not deduped (["GRWX","GRWX"] makes 2 vendor calls), so "one vendor call per fund" doesn't hold for duplicate input.
+    - Task 11: "12 months became 3 quarters instead of 4" is wrong — the starter formula round(n * PER_YEAR[old] / PER_YEAR[new]) yields 36 quarters for 12 months;
+   the "4 quarters → 16 annual" example is correct. All six bugs are otherwise fixed and reported accurately.
+    - Task 03: the "explicit display_name is never clobbered" guard only holds when the statement sets both columns to the same value; setting both to conflicting
+  values still lets the display_name trigger overwrite full_name.
+
+  Tasks 01, 03, 06, 08, 09, 11, and 12 are correct against the rubrics and hidden graders; Task 05 Go, Task 07's tested interleavings, and Task 10's
+  collection/dict/text rules otherwise match the reference.
