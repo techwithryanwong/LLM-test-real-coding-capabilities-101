@@ -1,0 +1,1201 @@
+{
+ "version": 1,
+ "charts": [
+  {
+   "id": "h001",
+   "title": "Trailing returns: DEYU, EMHZ, BOLT, LIFT, EMEM and TRAC",
+   "description": "Trailing total returns for DEYU, EMHZ, BOLT, LIFT, EMEM, TRAC",
+   "defaults": {
+    "symbols": [
+     "DEYU",
+     "EMHZ",
+     "BOLT",
+     "LIFT",
+     "EMEM",
+     "TRAC"
+    ],
+    "start": "2012-01-03",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "DEYU",
+      "EMHZ",
+      "BOLT",
+      "LIFT",
+      "EMEM",
+      "TRAC"
+     ],
+     "start": "2012-01-03",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = [[\"DEYU\"] + trailing_set(data[\"prices\"][\"DEYU\"])]\nsecond = [[\"EMHZ\"] + trailing_set(data[\"prices\"][\"EMHZ\"])]\nthird = [[\"BOLT\"] + trailing_set(data[\"prices\"][\"BOLT\"])]\nfourth = [[\"LIFT\"] + trailing_set(data[\"prices\"][\"LIFT\"])]\nfifth = [[\"EMEM\"] + trailing_set(data[\"prices\"][\"EMEM\"])]\nsixth = [[\"TRAC\"] + trailing_set(data[\"prices\"][\"TRAC\"])]\nresult = {\"rows\": first + second + third + fourth + fifth + sixth, \"left_out\": []}\n",
+   "chart": "TITLE = \"Trailing returns: DEYU, EMHZ, BOLT, LIFT, EMEM and TRAC\"\nSUBTITLE = \"Total return (%), to the latest close\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"table\",\n         \"columns\": [\"Company\", \"1 year\", \"3 years\", \"5 years\"],\n         \"rows\": [[label(r[0])] + r[1:] for r in result[\"rows\"] if any(x is not None for x in r[1:])],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h002",
+   "title": "MALL, ROOF, TOWR, ONYS and REIF: drawdown from peak since 2004",
+   "description": "Drawdown from peak for MALL, ROOF, TOWR, ONYS, REIF",
+   "defaults": {
+    "symbols": [
+     "MALL",
+     "ROOF",
+     "TOWR",
+     "ONYS",
+     "REIF"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "monthly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "MALL",
+      "ROOF",
+      "TOWR",
+      "ONYS",
+      "REIF"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "monthly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"MALL\"]\nsecond = data[\"prices\"][\"ROOF\"]\nthird = data[\"prices\"][\"TOWR\"]\nfourth = data[\"prices\"][\"ONYS\"]\nfifth = data[\"prices\"][\"REIF\"]\nresult = {\"lines\": [\n    {\"key\": \"MALL\", \"points\": drawdown(first)},\n    {\"key\": \"ROOF\", \"points\": drawdown(second)},\n    {\"key\": \"TOWR\", \"points\": drawdown(third)},\n    {\"key\": \"ONYS\", \"points\": drawdown(fourth)},\n    {\"key\": \"REIF\", \"points\": drawdown(fifth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"MALL, ROOF, TOWR, ONYS and REIF: drawdown from peak since 2004\"\nSUBTITLE = \"Monthly, % below the running peak\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h003",
+   "title": "LARW, GRID, DUKJ and AMPS: net margin since 2018",
+   "description": "Net margin for LARW, GRID, DUKJ, AMPS",
+   "defaults": {
+    "symbols": [
+     "LARW",
+     "GRID",
+     "DUKJ",
+     "AMPS"
+    ],
+    "start": "2018-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "LARW",
+      "GRID",
+      "DUKJ",
+      "AMPS"
+     ],
+     "start": "2018-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"LARW\"]\nsecond = data[\"fin\"][\"GRID\"]\nthird = data[\"fin\"][\"DUKJ\"]\nfourth = data[\"fin\"][\"AMPS\"]\nresult = {\"lines\": [\n    {\"key\": \"LARW\", \"points\": margin_series(first)},\n    {\"key\": \"GRID\", \"points\": margin_series(second)},\n    {\"key\": \"DUKJ\", \"points\": margin_series(third)},\n    {\"key\": \"AMPS\", \"points\": margin_series(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"LARW, GRID, DUKJ and AMPS: net margin since 2018\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h004",
+   "title": "Revenue growth: Northgate Insurance Inc, Keystone Insurance Inc, Delta Insurance Inc, Granite Insurance Inc, Umbrella Insurance Inc and Anchor Life Inc",
+   "description": "Revenue growth for NOGP, KEKE, DEEH, GRMC, UMBR, ANCR",
+   "defaults": {
+    "symbols": [
+     "NOGP",
+     "KEKE",
+     "DEEH",
+     "GRMC",
+     "UMBR",
+     "ANCR"
+    ],
+    "start": "2004-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "NOGP",
+      "KEKE",
+      "DEEH",
+      "GRMC",
+      "UMBR",
+      "ANCR"
+     ],
+     "start": "2004-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"NOGP\"]\nsecond = data[\"fin\"][\"KEKE\"]\nthird = data[\"fin\"][\"DEEH\"]\nfourth = data[\"fin\"][\"GRMC\"]\nfifth = data[\"fin\"][\"UMBR\"]\nsixth = data[\"fin\"][\"ANCR\"]\nresult = {\"bars\": {\"NOGP\": yoy(first, \"revenue\"), \"KEKE\": yoy(second, \"revenue\"), \"DEEH\": yoy(third, \"revenue\"), \"GRMC\": yoy(fourth, \"revenue\"), \"UMBR\": yoy(fifth, \"revenue\"), \"ANCR\": yoy(sixth, \"revenue\")}, \"left_out\": []}\n",
+   "chart": "TITLE = \"Revenue growth: Northgate Insurance Inc, Keystone Insurance Inc, Delta Insurance Inc, Granite Insurance Inc, Umbrella Insurance Inc and Anchor Life Inc\"\nSUBTITLE = \"Latest quarter vs the same quarter a year earlier (%)\"\n\nLABELS = {\"NOGP\": \"Northgate Insurance Inc\", \"KEKE\": \"Keystone Insurance Inc\", \"DEEH\": \"Delta Insurance Inc\", \"GRMC\": \"Granite Insurance Inc\", \"UMBR\": \"Umbrella Insurance Inc\", \"ANCR\": \"Anchor Life Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"bar\",\n         \"categories\": [label(s) for s, v in result[\"bars\"].items() if v is not None],\n         \"series\": [{\"name\": \"Revenue growth (%)\", \"data\": [v for v in result[\"bars\"].values() if v is not None]}],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h005",
+   "title": "YABH, PAGE, EMRC, STRM, UPPS and UPBN: rolling volatility since 2004",
+   "description": "Rolling volatility for YABH, PAGE, EMRC, STRM, UPPS, UPBN",
+   "defaults": {
+    "symbols": [
+     "YABH",
+     "PAGE",
+     "EMRC",
+     "STRM",
+     "UPPS",
+     "UPBN"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "monthly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "YABH",
+      "PAGE",
+      "EMRC",
+      "STRM",
+      "UPPS",
+      "UPBN"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "monthly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"YABH\"]\nsecond = data[\"prices\"][\"PAGE\"]\nthird = data[\"prices\"][\"EMRC\"]\nfourth = data[\"prices\"][\"STRM\"]\nfifth = data[\"prices\"][\"UPPS\"]\nsixth = data[\"prices\"][\"UPBN\"]\nresult = {\"lines\": [\n    {\"key\": \"YABH\", \"points\": rolling_vol(first, periods_per_year(params[\"freq\"]))},\n    {\"key\": \"PAGE\", \"points\": rolling_vol(second, periods_per_year(params[\"freq\"]))},\n    {\"key\": \"EMRC\", \"points\": rolling_vol(third, periods_per_year(params[\"freq\"]))},\n    {\"key\": \"STRM\", \"points\": rolling_vol(fourth, periods_per_year(params[\"freq\"]))},\n    {\"key\": \"UPPS\", \"points\": rolling_vol(fifth, periods_per_year(params[\"freq\"]))},\n    {\"key\": \"UPBN\", \"points\": rolling_vol(sixth, periods_per_year(params[\"freq\"]))},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"YABH, PAGE, EMRC, STRM, UPPS and UPBN: rolling volatility since 2004\"\nSUBTITLE = \"Monthly returns, trailing one-year volatility (%)\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h006",
+   "title": "Northgate Pharmaceuticals Inc, Molecule Bio Inc, Britannia Pharma ADR, Quarry Pharmaceuticals Inc, Dosewell Inc and Tidal Pharmaceuticals Inc: net margin since 2004",
+   "description": "Net margin for NOJA, MOLC, BRIT, QUSU, DOSE, TIAV",
+   "defaults": {
+    "symbols": [
+     "NOJA",
+     "MOLC",
+     "BRIT",
+     "QUSU",
+     "DOSE",
+     "TIAV"
+    ],
+    "start": "2004-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "NOJA",
+      "MOLC",
+      "BRIT",
+      "QUSU",
+      "DOSE",
+      "TIAV"
+     ],
+     "start": "2004-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"NOJA\"]\nsecond = data[\"fin\"][\"MOLC\"]\nthird = data[\"fin\"][\"BRIT\"]\nfourth = data[\"fin\"][\"QUSU\"]\nfifth = data[\"fin\"][\"DOSE\"]\nsixth = data[\"fin\"][\"TIAV\"]\nresult = {\"lines\": [\n    {\"key\": \"NOJA\", \"points\": margin_series(first)},\n    {\"key\": \"MOLC\", \"points\": margin_series(second)},\n    {\"key\": \"BRIT\", \"points\": margin_series(third)},\n    {\"key\": \"QUSU\", \"points\": margin_series(fourth)},\n    {\"key\": \"DOSE\", \"points\": margin_series(fifth)},\n    {\"key\": \"TIAV\", \"points\": margin_series(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Northgate Pharmaceuticals Inc, Molecule Bio Inc, Britannia Pharma ADR, Quarry Pharmaceuticals Inc, Dosewell Inc and Tidal Pharmaceuticals Inc: net margin since 2004\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"NOJA\": \"Northgate Pharmaceuticals Inc\", \"MOLC\": \"Molecule Bio Inc\", \"BRIT\": \"Britannia Pharma ADR\", \"QUSU\": \"Quarry Pharmaceuticals Inc\", \"DOSE\": \"Dosewell Inc\", \"TIAV\": \"Tidal Pharmaceuticals Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h007",
+   "title": "Printwell Inc, Cobalt Telecom Inc, Trackline Freight Inc and Cobalt Auto Inc: drawdown from peak since 2004",
+   "description": "Drawdown from peak for PRNT, COSH, TRAK, COHW",
+   "defaults": {
+    "symbols": [
+     "PRNT",
+     "COSH",
+     "TRAK",
+     "COHW"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "PRNT",
+      "COSH",
+      "TRAK",
+      "COHW"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "PRNT",
+      "COSH",
+      "TRAK",
+      "COHW"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"PRNT\"]\nsecond = data[\"prices\"][\"COSH\"]\nthird = data[\"prices\"][\"TRAK\"]\nfourth = data[\"prices\"][\"COHW\"]\nresult = {\"lines\": [\n    {\"key\": \"PRNT\", \"points\": drawdown(first)},\n    {\"key\": \"COSH\", \"points\": drawdown(second)},\n    {\"key\": \"TRAK\", \"points\": drawdown(third)},\n    {\"key\": \"COHW\", \"points\": drawdown(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Printwell Inc, Cobalt Telecom Inc, Trackline Freight Inc and Cobalt Auto Inc: drawdown from peak since 2004\"\nSUBTITLE = \"Weekly, % below the running peak\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h008",
+   "title": "Meridian Steel Inc, Upland Steel Inc and Cedar Steel Inc: price performance since 2010",
+   "description": "Price performance for MEZE, UPKA, CEVG",
+   "defaults": {
+    "symbols": [
+     "MEZE",
+     "UPKA",
+     "CEVG"
+    ],
+    "start": "2010-01-04",
+    "end": "2025-12-31",
+    "freq": "monthly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "MEZE",
+      "UPKA",
+      "CEVG"
+     ],
+     "start": "2010-01-04",
+     "end": "2025-12-31",
+     "freq": "monthly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"MEZE\"]\nsecond = data[\"prices\"][\"UPKA\"]\nthird = data[\"prices\"][\"CEVG\"]\nresult = {\"lines\": [\n    {\"key\": \"MEZE\", \"points\": rebase(first)},\n    {\"key\": \"UPKA\", \"points\": rebase(second)},\n    {\"key\": \"CEVG\", \"points\": rebase(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Meridian Steel Inc, Upland Steel Inc and Cedar Steel Inc: price performance since 2010\"\nSUBTITLE = \"Monthly, total return rebased to 100\"\n\nLABELS = {\"MEZE\": \"Meridian Steel Inc\", \"UPKA\": \"Upland Steel Inc\", \"CEVG\": \"Cedar Steel Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h009",
+   "title": "Trailing returns: Willow Household Inc, Purehome Inc, Towelmark Inc, Redwood Household Inc, Aspen Household Inc and Tidal Household Inc",
+   "description": "Trailing total returns for WICH, PURE, TOWL, REWA, ASEU, TISH",
+   "defaults": {
+    "symbols": [
+     "WICH",
+     "PURE",
+     "TOWL",
+     "REWA",
+     "ASEU",
+     "TISH"
+    ],
+    "start": "2015-01-02",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "WICH",
+      "PURE",
+      "TOWL",
+      "REWA",
+      "ASEU",
+      "TISH"
+     ],
+     "start": "2015-01-02",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "WICH",
+      "PURE",
+      "TOWL",
+      "REWA",
+      "ASEU",
+      "TISH"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = [[\"WICH\"] + trailing_set(data[\"prices\"][\"WICH\"])]\nsecond = [[\"PURE\"] + trailing_set(data[\"prices\"][\"PURE\"])]\nthird = [[\"TOWL\"] + trailing_set(data[\"prices\"][\"TOWL\"])]\nfourth = [[\"REWA\"] + trailing_set(data[\"prices\"][\"REWA\"])]\nfifth = [[\"ASEU\"] + trailing_set(data[\"prices\"][\"ASEU\"])]\nsixth = [[\"TISH\"] + trailing_set(data[\"prices\"][\"TISH\"])]\nresult = {\"rows\": first + second + third + fourth + fifth + sixth, \"left_out\": []}\n",
+   "chart": "TITLE = \"Trailing returns: Willow Household Inc, Purehome Inc, Towelmark Inc, Redwood Household Inc, Aspen Household Inc and Tidal Household Inc\"\nSUBTITLE = \"Total return (%), to the latest close\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"table\",\n         \"columns\": [\"Company\", \"1 year\", \"3 years\", \"5 years\"],\n         \"rows\": [[label(r[0])] + r[1:] for r in result[\"rows\"] if any(x is not None for x in r[1:])],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h010",
+   "title": "Quarry Oil Inc, Ember Oil Inc, Drillco Inc and Rigstar Inc: net margin since 2018",
+   "description": "Net margin for QUKP, EMAP, DRLL, RIGS",
+   "defaults": {
+    "symbols": [
+     "QUKP",
+     "EMAP",
+     "DRLL",
+     "RIGS"
+    ],
+    "start": "2018-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "QUKP",
+      "EMAP",
+      "DRLL",
+      "RIGS"
+     ],
+     "start": "2018-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"QUKP\"]\nsecond = data[\"fin\"][\"EMAP\"]\nthird = data[\"fin\"][\"DRLL\"]\nfourth = data[\"fin\"][\"RIGS\"]\nresult = {\"lines\": [\n    {\"key\": \"QUKP\", \"points\": margin_series(first)},\n    {\"key\": \"EMAP\", \"points\": margin_series(second)},\n    {\"key\": \"DRLL\", \"points\": margin_series(third)},\n    {\"key\": \"RIGS\", \"points\": margin_series(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Quarry Oil Inc, Ember Oil Inc, Drillco Inc and Rigstar Inc: net margin since 2018\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"QUKP\": \"Quarry Oil Inc\", \"EMAP\": \"Ember Oil Inc\", \"DRLL\": \"Drillco Inc\", \"RIGS\": \"Rigstar Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h011",
+   "title": "ASTL, NOXP and FRSH: price performance since 2010",
+   "description": "Price performance for ASTL, NOXP, FRSH",
+   "defaults": {
+    "symbols": [
+     "ASTL",
+     "NOXP",
+     "FRSH"
+    ],
+    "start": "2010-01-04",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "ASTL",
+      "NOXP",
+      "FRSH"
+     ],
+     "start": "2010-01-04",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"ASTL\"]\nsecond = data[\"prices\"][\"NOXP\"]\nthird = data[\"prices\"][\"FRSH\"]\nresult = {\"lines\": [\n    {\"key\": \"ASTL\", \"points\": rebase(first)},\n    {\"key\": \"NOXP\", \"points\": rebase(second)},\n    {\"key\": \"FRSH\", \"points\": rebase(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"ASTL, NOXP and FRSH: price performance since 2010\"\nSUBTITLE = \"Weekly, total return rebased to 100\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h012",
+   "title": "GRVD, SUDS, TISH, TOWL, BRSH and REWA: drawdown from peak since 2020",
+   "description": "Drawdown from peak for GRVD, SUDS, TISH, TOWL, BRSH, REWA",
+   "defaults": {
+    "symbols": [
+     "GRVD",
+     "SUDS",
+     "TISH",
+     "TOWL",
+     "BRSH",
+     "REWA"
+    ],
+    "start": "2020-01-02",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "GRVD",
+      "SUDS",
+      "TISH",
+      "TOWL",
+      "BRSH",
+      "REWA"
+     ],
+     "start": "2020-01-02",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"GRVD\"]\nsecond = data[\"prices\"][\"SUDS\"]\nthird = data[\"prices\"][\"TISH\"]\nfourth = data[\"prices\"][\"TOWL\"]\nfifth = data[\"prices\"][\"BRSH\"]\nsixth = data[\"prices\"][\"REWA\"]\nresult = {\"lines\": [\n    {\"key\": \"GRVD\", \"points\": drawdown(first)},\n    {\"key\": \"SUDS\", \"points\": drawdown(second)},\n    {\"key\": \"TISH\", \"points\": drawdown(third)},\n    {\"key\": \"TOWL\", \"points\": drawdown(fourth)},\n    {\"key\": \"BRSH\", \"points\": drawdown(fifth)},\n    {\"key\": \"REWA\", \"points\": drawdown(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"GRVD, SUDS, TISH, TOWL, BRSH and REWA: drawdown from peak since 2020\"\nSUBTITLE = \"Daily, % below the running peak\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h013",
+   "title": "SPRG, BRWD and VALP: net margin since 2015",
+   "description": "Net margin for SPRG, BRWD, VALP",
+   "defaults": {
+    "symbols": [
+     "SPRG",
+     "BRWD",
+     "VALP"
+    ],
+    "start": "2015-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "SPRG",
+      "BRWD",
+      "VALP"
+     ],
+     "start": "2015-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"SPRG\"]\nsecond = data[\"fin\"][\"BRWD\"]\nthird = data[\"fin\"][\"VALP\"]\nresult = {\"lines\": [\n    {\"key\": \"SPRG\", \"points\": margin_series(first)},\n    {\"key\": \"BRWD\", \"points\": margin_series(second)},\n    {\"key\": \"VALP\", \"points\": margin_series(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"SPRG, BRWD and VALP: net margin since 2015\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h014",
+   "title": "BRDM, SMCP, INTL and EMKT: price performance since 2004",
+   "description": "Price performance for BRDM, SMCP, INTL, EMKT",
+   "defaults": {
+    "symbols": [
+     "BRDM",
+     "SMCP",
+     "INTL",
+     "EMKT"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "BRDM",
+      "SMCP",
+      "INTL",
+      "EMKT"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"BRDM\"]\nsecond = data[\"prices\"][\"SMCP\"]\nthird = data[\"prices\"][\"INTL\"]\nfourth = data[\"prices\"][\"EMKT\"]\nresult = {\"lines\": [\n    {\"key\": \"BRDM\", \"points\": rebase(first)},\n    {\"key\": \"SMCP\", \"points\": rebase(second)},\n    {\"key\": \"INTL\", \"points\": rebase(third)},\n    {\"key\": \"EMKT\", \"points\": rebase(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"BRDM, SMCP, INTL and EMKT: price performance since 2004\"\nSUBTITLE = \"Weekly, total return rebased to 100\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h015",
+   "title": "Yarrow Railroads Inc, Switchyard Inc, Aspen Railroads Inc, Railway National Inc, Maple Rail ADR and Trackline Freight Inc: drawdown from peak since 2010",
+   "description": "Drawdown from peak for YAJH, SWCH, ASBS, RAIL, MAPL, TRAK",
+   "defaults": {
+    "symbols": [
+     "YAJH",
+     "SWCH",
+     "ASBS",
+     "RAIL",
+     "MAPL",
+     "TRAK"
+    ],
+    "start": "2010-01-04",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "YAJH",
+      "SWCH",
+      "ASBS",
+      "RAIL",
+      "MAPL",
+      "TRAK"
+     ],
+     "start": "2010-01-04",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "YAJH",
+      "SWCH",
+      "ASBS",
+      "RAIL",
+      "MAPL",
+      "TRAK"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"YAJH\"]\nsecond = data[\"prices\"][\"SWCH\"]\nthird = data[\"prices\"][\"ASBS\"]\nfourth = data[\"prices\"][\"RAIL\"]\nfifth = data[\"prices\"][\"MAPL\"]\nsixth = data[\"prices\"][\"TRAK\"]\nresult = {\"lines\": [\n    {\"key\": \"YAJH\", \"points\": drawdown(first)},\n    {\"key\": \"SWCH\", \"points\": drawdown(second)},\n    {\"key\": \"ASBS\", \"points\": drawdown(third)},\n    {\"key\": \"RAIL\", \"points\": drawdown(fourth)},\n    {\"key\": \"MAPL\", \"points\": drawdown(fifth)},\n    {\"key\": \"TRAK\", \"points\": drawdown(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Yarrow Railroads Inc, Switchyard Inc, Aspen Railroads Inc, Railway National Inc, Maple Rail ADR and Trackline Freight Inc: drawdown from peak since 2010\"\nSUBTITLE = \"Weekly, % below the running peak\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h016",
+   "title": "Keystone Railroads Inc, Boltworks Inc, Everest Software Group Inc and Dune Banks Inc: net margin since 2015",
+   "description": "Net margin for KETK, BOLT, EVCC, DUNT",
+   "defaults": {
+    "symbols": [
+     "KETK",
+     "BOLT",
+     "EVCC",
+     "DUNT"
+    ],
+    "start": "2015-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "KETK",
+      "BOLT",
+      "EVCC",
+      "DUNT"
+     ],
+     "start": "2015-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"KETK\"]\nsecond = data[\"fin\"][\"BOLT\"]\nthird = data[\"fin\"][\"EVCC\"]\nfourth = data[\"fin\"][\"DUNT\"]\nresult = {\"lines\": [\n    {\"key\": \"KETK\", \"points\": margin_series(first)},\n    {\"key\": \"BOLT\", \"points\": margin_series(second)},\n    {\"key\": \"EVCC\", \"points\": margin_series(third)},\n    {\"key\": \"DUNT\", \"points\": margin_series(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Keystone Railroads Inc, Boltworks Inc, Everest Software Group Inc and Dune Banks Inc: net margin since 2015\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"KETK\": \"Keystone Railroads Inc\", \"BOLT\": \"Boltworks Inc\", \"EVCC\": \"Everest Software Group Inc\", \"DUNT\": \"Dune Banks Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h017",
+   "title": "Cedar Banks Inc, Bridgewater Banc Inc, Counterpoint Bancorp Inc, Dune Banks Inc, Iris Banks Inc and Mintline Bank Inc: net margin since 2018",
+   "description": "Net margin for CEFY, BRDG, CNTR, DUNT, IRKN, MINT",
+   "defaults": {
+    "symbols": [
+     "CEFY",
+     "BRDG",
+     "CNTR",
+     "DUNT",
+     "IRKN",
+     "MINT"
+    ],
+    "start": "2018-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "CEFY",
+      "BRDG",
+      "CNTR",
+      "DUNT",
+      "IRKN",
+      "MINT"
+     ],
+     "start": "2018-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "CEFY",
+      "BRDG",
+      "CNTR",
+      "DUNT",
+      "IRKN",
+      "MINT"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"CEFY\"]\nsecond = data[\"fin\"][\"BRDG\"]\nthird = data[\"fin\"][\"CNTR\"]\nfourth = data[\"fin\"][\"DUNT\"]\nfifth = data[\"fin\"][\"IRKN\"]\nsixth = data[\"fin\"][\"MINT\"]\nresult = {\"lines\": [\n    {\"key\": \"CEFY\", \"points\": margin_series(first)},\n    {\"key\": \"BRDG\", \"points\": margin_series(second)},\n    {\"key\": \"CNTR\", \"points\": margin_series(third)},\n    {\"key\": \"DUNT\", \"points\": margin_series(fourth)},\n    {\"key\": \"IRKN\", \"points\": margin_series(fifth)},\n    {\"key\": \"MINT\", \"points\": margin_series(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Cedar Banks Inc, Bridgewater Banc Inc, Counterpoint Bancorp Inc, Dune Banks Inc, Iris Banks Inc and Mintline Bank Inc: net margin since 2018\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h018",
+   "title": "Drillco Inc, Vantage Oil Inc and Barrelhouse Oil Inc: net margin since 2018",
+   "description": "Net margin for DRLL, VAVN, BRRL",
+   "defaults": {
+    "symbols": [
+     "DRLL",
+     "VAVN",
+     "BRRL"
+    ],
+    "start": "2018-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "DRLL",
+      "VAVN",
+      "BRRL"
+     ],
+     "start": "2018-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"DRLL\"]\nsecond = data[\"fin\"][\"VAVN\"]\nthird = data[\"fin\"][\"BRRL\"]\nresult = {\"lines\": [\n    {\"key\": \"DRLL\", \"points\": margin_series(first)},\n    {\"key\": \"VAVN\", \"points\": margin_series(second)},\n    {\"key\": \"BRRL\", \"points\": margin_series(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Drillco Inc, Vantage Oil Inc and Barrelhouse Oil Inc: net margin since 2018\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"DRLL\": \"Drillco Inc\", \"VAVN\": \"Vantage Oil Inc\", \"BRRL\": \"Barrelhouse Oil Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h019",
+   "title": "Sakura Electronics ADR, Printwell Inc and Iris Hardware Inc: net margin since 2004",
+   "description": "Net margin for SAKR, PRNT, IRMV",
+   "defaults": {
+    "symbols": [
+     "SAKR",
+     "PRNT",
+     "IRMV"
+    ],
+    "start": "2004-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "SAKR",
+      "PRNT",
+      "IRMV"
+     ],
+     "start": "2004-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "SAKR",
+      "PRNT",
+      "IRMV"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"SAKR\"]\nsecond = data[\"fin\"][\"PRNT\"]\nthird = data[\"fin\"][\"IRMV\"]\nresult = {\"lines\": [\n    {\"key\": \"SAKR\", \"points\": margin_series(first)},\n    {\"key\": \"PRNT\", \"points\": margin_series(second)},\n    {\"key\": \"IRMV\", \"points\": margin_series(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Sakura Electronics ADR, Printwell Inc and Iris Hardware Inc: net margin since 2004\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h020",
+   "title": "Trailing returns: INDF, ENRF and BRDM",
+   "description": "Trailing total returns for INDF, ENRF, BRDM",
+   "defaults": {
+    "symbols": [
+     "INDF",
+     "ENRF",
+     "BRDM"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "INDF",
+      "ENRF",
+      "BRDM"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = [[\"INDF\"] + trailing_set(data[\"prices\"][\"INDF\"])]\nsecond = [[\"ENRF\"] + trailing_set(data[\"prices\"][\"ENRF\"])]\nthird = [[\"BRDM\"] + trailing_set(data[\"prices\"][\"BRDM\"])]\nresult = {\"rows\": first + second + third, \"left_out\": []}\n",
+   "chart": "TITLE = \"Trailing returns: INDF, ENRF and BRDM\"\nSUBTITLE = \"Total return (%), to the latest close\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"table\",\n         \"columns\": [\"Company\", \"1 year\", \"3 years\", \"5 years\"],\n         \"rows\": [[label(r[0])] + r[1:] for r in result[\"rows\"] if any(x is not None for x in r[1:])],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h021",
+   "title": "Novasoft Inc, Query Labs Inc, Prairie Software Inc and Everest Software Inc: net margin since 2015",
+   "description": "Net margin for NOVA, QURY, PRHL, EVXV",
+   "defaults": {
+    "symbols": [
+     "NOVA",
+     "QURY",
+     "PRHL",
+     "EVXV"
+    ],
+    "start": "2015-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "NOVA",
+      "QURY",
+      "PRHL",
+      "EVXV"
+     ],
+     "start": "2015-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"NOVA\"]\nsecond = data[\"fin\"][\"QURY\"]\nthird = data[\"fin\"][\"PRHL\"]\nfourth = data[\"fin\"][\"EVXV\"]\nresult = {\"lines\": [\n    {\"key\": \"NOVA\", \"points\": margin_series(first)},\n    {\"key\": \"QURY\", \"points\": margin_series(second)},\n    {\"key\": \"PRHL\", \"points\": margin_series(third)},\n    {\"key\": \"EVXV\", \"points\": margin_series(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Novasoft Inc, Query Labs Inc, Prairie Software Inc and Everest Software Inc: net margin since 2015\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"NOVA\": \"Novasoft Inc\", \"QURY\": \"Query Labs Inc\", \"PRHL\": \"Prairie Software Inc\", \"EVXV\": \"Everest Software Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h022",
+   "title": "Trailing returns: Prairie REITs Inc, Rooftop REIT Inc, Willow REITs Group Inc, Zenith REITs Inc and Onyx REITs Inc",
+   "description": "Trailing total returns for PRVR, ROOF, WIVC, ZEDY, ONYS",
+   "defaults": {
+    "symbols": [
+     "PRVR",
+     "ROOF",
+     "WIVC",
+     "ZEDY",
+     "ONYS"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "PRVR",
+      "ROOF",
+      "WIVC",
+      "ZEDY",
+      "ONYS"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = [[\"PRVR\"] + trailing_set(data[\"prices\"][\"PRVR\"])]\nsecond = [[\"ROOF\"] + trailing_set(data[\"prices\"][\"ROOF\"])]\nthird = [[\"WIVC\"] + trailing_set(data[\"prices\"][\"WIVC\"])]\nfourth = [[\"ZEDY\"] + trailing_set(data[\"prices\"][\"ZEDY\"])]\nfifth = [[\"ONYS\"] + trailing_set(data[\"prices\"][\"ONYS\"])]\nresult = {\"rows\": first + second + third + fourth + fifth, \"left_out\": []}\n",
+   "chart": "TITLE = \"Trailing returns: Prairie REITs Inc, Rooftop REIT Inc, Willow REITs Group Inc, Zenith REITs Inc and Onyx REITs Inc\"\nSUBTITLE = \"Total return (%), to the latest close\"\n\nLABELS = {\"PRVR\": \"Prairie REITs Inc\", \"ROOF\": \"Rooftop REIT Inc\", \"WIVC\": \"Willow REITs Group Inc\", \"ZEDY\": \"Zenith REITs Inc\", \"ONYS\": \"Onyx REITs Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"table\",\n         \"columns\": [\"Company\", \"1 year\", \"3 years\", \"5 years\"],\n         \"rows\": [[label(r[0])] + r[1:] for r in result[\"rows\"] if any(x is not None for x in r[1:])],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h023",
+   "title": "Cablenet Inc, Screenly Inc, Keystone Hardware Inc, Ember Hardware Inc and Sakura Electronics ADR: drawdown from peak since 2004",
+   "description": "Drawdown from peak for CABL, SCRN, KEML, EMZN, SAKR",
+   "defaults": {
+    "symbols": [
+     "CABL",
+     "SCRN",
+     "KEML",
+     "EMZN",
+     "SAKR"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "CABL",
+      "SCRN",
+      "KEML",
+      "EMZN",
+      "SAKR"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"CABL\"]\nsecond = data[\"prices\"][\"SCRN\"]\nthird = data[\"prices\"][\"KEML\"]\nfourth = data[\"prices\"][\"EMZN\"]\nfifth = data[\"prices\"][\"SAKR\"]\nresult = {\"lines\": [\n    {\"key\": \"CABL\", \"points\": drawdown(first)},\n    {\"key\": \"SCRN\", \"points\": drawdown(second)},\n    {\"key\": \"KEML\", \"points\": drawdown(third)},\n    {\"key\": \"EMZN\", \"points\": drawdown(fourth)},\n    {\"key\": \"SAKR\", \"points\": drawdown(fifth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Cablenet Inc, Screenly Inc, Keystone Hardware Inc, Ember Hardware Inc and Sakura Electronics ADR: drawdown from peak since 2004\"\nSUBTITLE = \"Weekly, % below the running peak\"\n\nLABELS = {\"CABL\": \"Cablenet Inc\", \"SCRN\": \"Screenly Inc\", \"KEML\": \"Keystone Hardware Inc\", \"EMZN\": \"Ember Hardware Inc\", \"SAKR\": \"Sakura Electronics ADR\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h024",
+   "title": "CRUD, EMAP, QUHE, DRLL, FLAR and RIGS: net margin since 2004",
+   "description": "Net margin for CRUD, EMAP, QUHE, DRLL, FLAR, RIGS",
+   "defaults": {
+    "symbols": [
+     "CRUD",
+     "EMAP",
+     "QUHE",
+     "DRLL",
+     "FLAR",
+     "RIGS"
+    ],
+    "start": "2004-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "CRUD",
+      "EMAP",
+      "QUHE",
+      "DRLL",
+      "FLAR",
+      "RIGS"
+     ],
+     "start": "2004-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"CRUD\"]\nsecond = data[\"fin\"][\"EMAP\"]\nthird = data[\"fin\"][\"QUHE\"]\nfourth = data[\"fin\"][\"DRLL\"]\nfifth = data[\"fin\"][\"FLAR\"]\nsixth = data[\"fin\"][\"RIGS\"]\nresult = {\"lines\": [\n    {\"key\": \"CRUD\", \"points\": margin_series(first)},\n    {\"key\": \"EMAP\", \"points\": margin_series(second)},\n    {\"key\": \"QUHE\", \"points\": margin_series(third)},\n    {\"key\": \"DRLL\", \"points\": margin_series(fourth)},\n    {\"key\": \"FLAR\", \"points\": margin_series(fifth)},\n    {\"key\": \"RIGS\", \"points\": margin_series(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"CRUD, EMAP, QUHE, DRLL, FLAR and RIGS: net margin since 2004\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\ndef label(s):\n    return s\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h025",
+   "title": "Keystone Insurance Inc, Anchor Life Inc, Meridian Insurance Inc, Granite Insurance Inc, Shield Mutual Inc and Quarry Insurance Inc: price performance since 2010",
+   "description": "Price performance for KEKE, ANCR, MEVP, GRMC, SHLD, QUJK",
+   "defaults": {
+    "symbols": [
+     "KEKE",
+     "ANCR",
+     "MEVP",
+     "GRMC",
+     "SHLD",
+     "QUJK"
+    ],
+    "start": "2010-01-04",
+    "end": "2025-12-31",
+    "freq": "weekly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "KEKE",
+      "ANCR",
+      "MEVP",
+      "GRMC",
+      "SHLD",
+      "QUJK"
+     ],
+     "start": "2010-01-04",
+     "end": "2025-12-31",
+     "freq": "weekly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"KEKE\"]\nsecond = data[\"prices\"][\"ANCR\"]\nthird = data[\"prices\"][\"MEVP\"]\nfourth = data[\"prices\"][\"GRMC\"]\nfifth = data[\"prices\"][\"SHLD\"]\nsixth = data[\"prices\"][\"QUJK\"]\nresult = {\"lines\": [\n    {\"key\": \"KEKE\", \"points\": rebase(first)},\n    {\"key\": \"ANCR\", \"points\": rebase(second)},\n    {\"key\": \"MEVP\", \"points\": rebase(third)},\n    {\"key\": \"GRMC\", \"points\": rebase(fourth)},\n    {\"key\": \"SHLD\", \"points\": rebase(fifth)},\n    {\"key\": \"QUJK\", \"points\": rebase(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Keystone Insurance Inc, Anchor Life Inc, Meridian Insurance Inc, Granite Insurance Inc, Shield Mutual Inc and Quarry Insurance Inc: price performance since 2010\"\nSUBTITLE = \"Weekly, total return rebased to 100\"\n\nLABELS = {\"KEKE\": \"Keystone Insurance Inc\", \"ANCR\": \"Anchor Life Inc\", \"MEVP\": \"Meridian Insurance Inc\", \"GRMC\": \"Granite Insurance Inc\", \"SHLD\": \"Shield Mutual Inc\", \"QUJK\": \"Quarry Insurance Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h026",
+   "title": "Lacewing Inc, Threadworks Inc, Knitfield Inc, Everest Footwear Inc, Lantern Footwear Group Inc and Quarry Footwear Inc: price performance since 2004",
+   "description": "Price performance for LACE, THRD, KNIT, EVND, LAWC, QUKD",
+   "defaults": {
+    "symbols": [
+     "LACE",
+     "THRD",
+     "KNIT",
+     "EVND",
+     "LAWC",
+     "QUKD"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "monthly"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "LACE",
+      "THRD",
+      "KNIT",
+      "EVND",
+      "LAWC",
+      "QUKD"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "monthly",
+     "field": "adj",
+     "as": "prices"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"LACE\"]\nsecond = data[\"prices\"][\"THRD\"]\nthird = data[\"prices\"][\"KNIT\"]\nfourth = data[\"prices\"][\"EVND\"]\nfifth = data[\"prices\"][\"LAWC\"]\nsixth = data[\"prices\"][\"QUKD\"]\nresult = {\"lines\": [\n    {\"key\": \"LACE\", \"points\": rebase(first)},\n    {\"key\": \"THRD\", \"points\": rebase(second)},\n    {\"key\": \"KNIT\", \"points\": rebase(third)},\n    {\"key\": \"EVND\", \"points\": rebase(fourth)},\n    {\"key\": \"LAWC\", \"points\": rebase(fifth)},\n    {\"key\": \"QUKD\", \"points\": rebase(sixth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Lacewing Inc, Threadworks Inc, Knitfield Inc, Everest Footwear Inc, Lantern Footwear Group Inc and Quarry Footwear Inc: price performance since 2004\"\nSUBTITLE = \"Monthly, total return rebased to 100\"\n\nLABELS = {\"LACE\": \"Lacewing Inc\", \"THRD\": \"Threadworks Inc\", \"KNIT\": \"Knitfield Inc\", \"EVND\": \"Everest Footwear Inc\", \"LAWC\": \"Lantern Footwear Group Inc\", \"QUKD\": \"Quarry Footwear Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h027",
+   "title": "Sakura Electronics ADR, Desktop Corp Inc and Cobalt Hardware Inc: drawdown from peak since 2015",
+   "description": "Drawdown from peak for SAKR, DSKT, COCC",
+   "defaults": {
+    "symbols": [
+     "SAKR",
+     "DSKT",
+     "COCC"
+    ],
+    "start": "2015-01-02",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "SAKR",
+      "DSKT",
+      "COCC"
+     ],
+     "start": "2015-01-02",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "SAKR",
+      "DSKT",
+      "COCC"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = data[\"prices\"][\"SAKR\"]\nsecond = data[\"prices\"][\"DSKT\"]\nthird = data[\"prices\"][\"COCC\"]\nresult = {\"lines\": [\n    {\"key\": \"SAKR\", \"points\": drawdown(first)},\n    {\"key\": \"DSKT\", \"points\": drawdown(second)},\n    {\"key\": \"COCC\", \"points\": drawdown(third)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Sakura Electronics ADR, Desktop Corp Inc and Cobalt Hardware Inc: drawdown from peak since 2015\"\nSUBTITLE = \"Daily, % below the running peak\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h028",
+   "title": "Zenith Software Group Inc, Bytewise Inc, Everest Software Group Inc and Pixelsoft Inc: net margin since 2019",
+   "description": "Net margin for ZEMY, BYTE, EVCC, PXLS",
+   "defaults": {
+    "symbols": [
+     "ZEMY",
+     "BYTE",
+     "EVCC",
+     "PXLS"
+    ],
+    "start": "2019-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "ZEMY",
+      "BYTE",
+      "EVCC",
+      "PXLS"
+     ],
+     "start": "2019-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"ZEMY\"]\nsecond = data[\"fin\"][\"BYTE\"]\nthird = data[\"fin\"][\"EVCC\"]\nfourth = data[\"fin\"][\"PXLS\"]\nresult = {\"lines\": [\n    {\"key\": \"ZEMY\", \"points\": margin_series(first)},\n    {\"key\": \"BYTE\", \"points\": margin_series(second)},\n    {\"key\": \"EVCC\", \"points\": margin_series(third)},\n    {\"key\": \"PXLS\", \"points\": margin_series(fourth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Zenith Software Group Inc, Bytewise Inc, Everest Software Group Inc and Pixelsoft Inc: net margin since 2019\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"ZEMY\": \"Zenith Software Group Inc\", \"BYTE\": \"Bytewise Inc\", \"EVCC\": \"Everest Software Group Inc\", \"PXLS\": \"Pixelsoft Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h029",
+   "title": "Trailing returns: Everest Footwear Inc, Lacewing Inc, Solemate Brands Inc and Lantern Footwear Inc",
+   "description": "Trailing total returns for EVND, LACE, SOLE, LAPK",
+   "defaults": {
+    "symbols": [
+     "EVND",
+     "LACE",
+     "SOLE",
+     "LAPK"
+    ],
+    "start": "2004-01-02",
+    "end": "2025-12-31",
+    "freq": "daily"
+   },
+   "plan": [
+    {
+     "op": "prices",
+     "symbols": [
+      "EVND",
+      "LACE",
+      "SOLE",
+      "LAPK"
+     ],
+     "start": "2004-01-02",
+     "end": "2025-12-31",
+     "freq": "daily",
+     "field": "adj",
+     "as": "prices"
+    },
+    {
+     "op": "profiles",
+     "symbols": [
+      "EVND",
+      "LACE",
+      "SOLE",
+      "LAPK"
+     ],
+     "as": "profiles"
+    }
+   ],
+   "transform": "first = [[\"EVND\"] + trailing_set(data[\"prices\"][\"EVND\"])]\nsecond = [[\"LACE\"] + trailing_set(data[\"prices\"][\"LACE\"])]\nthird = [[\"SOLE\"] + trailing_set(data[\"prices\"][\"SOLE\"])]\nfourth = [[\"LAPK\"] + trailing_set(data[\"prices\"][\"LAPK\"])]\nresult = {\"rows\": first + second + third + fourth, \"left_out\": []}\n",
+   "chart": "TITLE = \"Trailing returns: Everest Footwear Inc, Lacewing Inc, Solemate Brands Inc and Lantern Footwear Inc\"\nSUBTITLE = \"Total return (%), to the latest close\"\n\ndef label(s):\n    return data[\"profiles\"][s][\"name\"]\n\nnotes = []\nnotes.append(\"Source: vendor daily prices, adjusted for splits and dividends.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"table\",\n         \"columns\": [\"Company\", \"1 year\", \"3 years\", \"5 years\"],\n         \"rows\": [[label(r[0])] + r[1:] for r in result[\"rows\"] if any(x is not None for x in r[1:])],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  },
+  {
+   "id": "h030",
+   "title": "Shield Mutual Inc, Delta Insurance Inc, Guardpoint Inc, Umbrella Insurance Inc and Quarry Insurance Inc: net margin since 2018",
+   "description": "Net margin for SHLD, DEEH, GARD, UMBR, QUJK",
+   "defaults": {
+    "symbols": [
+     "SHLD",
+     "DEEH",
+     "GARD",
+     "UMBR",
+     "QUJK"
+    ],
+    "start": "2018-01-01",
+    "end": "2025-12-31",
+    "freq": null
+   },
+   "plan": [
+    {
+     "op": "statements",
+     "symbols": [
+      "SHLD",
+      "DEEH",
+      "GARD",
+      "UMBR",
+      "QUJK"
+     ],
+     "start": "2018-01-01",
+     "end": "2025-12-31",
+     "as": "fin"
+    }
+   ],
+   "transform": "first = data[\"fin\"][\"SHLD\"]\nsecond = data[\"fin\"][\"DEEH\"]\nthird = data[\"fin\"][\"GARD\"]\nfourth = data[\"fin\"][\"UMBR\"]\nfifth = data[\"fin\"][\"QUJK\"]\nresult = {\"lines\": [\n    {\"key\": \"SHLD\", \"points\": margin_series(first)},\n    {\"key\": \"DEEH\", \"points\": margin_series(second)},\n    {\"key\": \"GARD\", \"points\": margin_series(third)},\n    {\"key\": \"UMBR\", \"points\": margin_series(fourth)},\n    {\"key\": \"QUJK\", \"points\": margin_series(fifth)},\n], \"left_out\": []}\n",
+   "chart": "TITLE = \"Shield Mutual Inc, Delta Insurance Inc, Guardpoint Inc, Umbrella Insurance Inc and Quarry Insurance Inc: net margin since 2018\"\nSUBTITLE = \"Quarterly net margin (%)\"\n\nLABELS = {\"SHLD\": \"Shield Mutual Inc\", \"DEEH\": \"Delta Insurance Inc\", \"GARD\": \"Guardpoint Inc\", \"UMBR\": \"Umbrella Insurance Inc\", \"QUJK\": \"Quarry Insurance Inc\"}\n\ndef label(s):\n    return LABELS.get(s, s)\n\nnotes = []\nnotes.append(\"Source: vendor statements.\")\nchart = {\"title\": TITLE, \"subtitle\": SUBTITLE, \"type\": \"line\",\n         \"series\": [{\"name\": label(l[\"key\"]), \"data\": l[\"points\"]} for l in result[\"lines\"] if l[\"points\"]],\n         \"notes\": notes}\n",
+   "tags": [
+    "approved"
+   ]
+  }
+ ]
+}

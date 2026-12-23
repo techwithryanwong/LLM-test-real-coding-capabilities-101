@@ -1,0 +1,4259 @@
+[
+ {
+  "id": "c001",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Lodging",
+  "symbols": [
+   "HRBR",
+   "SKYL",
+   "PNTH",
+   "WAVE"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Peer performance: lodging companies since 2004"
+ },
+ {
+  "id": "c002",
+  "template": "perf",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOVA",
+   "CODX",
+   "BYTE",
+   "STAK"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Software names: price performance since 2010"
+ },
+ {
+  "id": "c003",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRCZ",
+   "DUVX",
+   "ANCR",
+   "PILL"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for PRCZ, DUVX, ANCR, PILL"
+ },
+ {
+  "id": "c004",
+  "template": "perf",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "Oil & Gas Integrated",
+  "symbols": [
+   "RIGS",
+   "DRLL",
+   "JUTR",
+   "EMAP"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for RIGS, DRLL, JUTR, EMAP"
+ },
+ {
+  "id": "c005",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUVX",
+   "VAPZ",
+   "CRCK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for DUVX, VAPZ, CRCK"
+ },
+ {
+  "id": "c006",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c007",
+  "template": "perf",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EVCC",
+   "QURY",
+   "APST",
+   "TECF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for EVCC, QURY, APST, TECF"
+ },
+ {
+  "id": "c008",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ASNK",
+   "UPVC",
+   "ONRK",
+   "VITL"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for ASNK, UPVC, ONRK, VITL"
+ },
+ {
+  "id": "c009",
+  "template": "perf",
+  "style": "dict",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Software",
+  "symbols": [
+   "TEUT",
+   "STAK",
+   "SYNC",
+   "PRHL",
+   "BYTE"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TEUT, STAK, SYNC, PRHL, BYTE"
+ },
+ {
+  "id": "c010",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TILV",
+   "JUKD",
+   "GRID",
+   "DUKJ",
+   "ASVR"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TILV, JUKD, GRID, DUKJ, ASVR"
+ },
+ {
+  "id": "c011",
+  "template": "perf",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "KEPL",
+   "APSE",
+   "MOLX",
+   "HODG"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for KEPL, APSE, MOLX, HODG"
+ },
+ {
+  "id": "c012",
+  "template": "perf",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRDM",
+   "SMCP",
+   "INTL",
+   "EMKT"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for BRDM, SMCP, INTL, EMKT"
+ },
+ {
+  "id": "c013",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ANCR",
+   "GRMC",
+   "UMBR",
+   "DEEH",
+   "FINF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for ANCR, GRMC, UMBR, DEEH, FINF"
+ },
+ {
+  "id": "c014",
+  "template": "perf",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRFZ",
+   "QUJH",
+   "SILC",
+   "WAFR",
+   "TECF"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for PRFZ, QUJH, SILC, WAFR, TECF"
+ },
+ {
+  "id": "c015",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SEDN",
+   "ONZE",
+   "KEYB",
+   "LIFT",
+   "WING"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for SEDN, ONZE, KEYB, LIFT, WING"
+ },
+ {
+  "id": "c016",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TRST",
+   "DEML",
+   "DUNT",
+   "FINF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TRST, DEML, DUNT, FINF"
+ },
+ {
+  "id": "c017",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "Refining",
+  "symbols": [
+   "TIPJ",
+   "REFN",
+   "CRCK",
+   "DEHY",
+   "DUVX",
+   "DENY"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TIPJ, REFN, CRCK, DEHY, DUVX, DENY"
+ },
+ {
+  "id": "c018",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ASXB",
+   "DUBL",
+   "COYT",
+   "HRTH",
+   "RIOO"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for ASXB, DUBL, COYT, HRTH, RIOO"
+ },
+ {
+  "id": "c019",
+  "template": "perf",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c020",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "RACK",
+   "SCRN",
+   "IRMV",
+   "TECF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for RACK, SCRN, IRMV, TECF"
+ },
+ {
+  "id": "c021",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "QUKD",
+   "DENM",
+   "SOLE"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for QUKD, DENM, SOLE"
+ },
+ {
+  "id": "c022",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUKJ",
+   "CEKX",
+   "GRID",
+   "LARW",
+   "UTLF"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for DUKJ, CEKX, GRID, LARW, UTLF"
+ },
+ {
+  "id": "c023",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "HLTF",
+   "UTLF",
+   "DEFF"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for HLTF, UTLF, DEFF"
+ },
+ {
+  "id": "c024",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPKA",
+   "JUMS",
+   "ALOY",
+   "FORG",
+   "RIOO",
+   "MEZE"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for UPKA, JUMS, ALOY, FORG, RIOO, MEZE"
+ },
+ {
+  "id": "c025",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "RESN",
+   "APSE",
+   "KEPL",
+   "KECA"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for RESN, APSE, KEPL, KECA"
+ },
+ {
+  "id": "c026",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "RIOO",
+   "FORG",
+   "MEZE",
+   "JUMS",
+   "ALOY",
+   "UPKA"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for RIOO, FORG, MEZE, JUMS, ALOY, UPKA"
+ },
+ {
+  "id": "c027",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REFN",
+   "DUVX",
+   "DENY"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for REFN, DUVX, DENY"
+ },
+ {
+  "id": "c028",
+  "template": "perf",
+  "style": "list",
+  "label": "profile",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "LGCP",
+   "SMCP",
+   "TBND",
+   "GOLD"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for LGCP, SMCP, TBND, GOLD"
+ },
+ {
+  "id": "c029",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c030",
+  "template": "perf",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TBND",
+   "CBND",
+   "HYLD",
+   "SHRT"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TBND, CBND, HYLD, SHRT"
+ },
+ {
+  "id": "c031",
+  "template": "perf",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRDG",
+   "MINT",
+   "KENV",
+   "LEDG",
+   "TRST"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for BRDG, MINT, KENV, LEDG, TRST"
+ },
+ {
+  "id": "c032",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c033",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REFN",
+   "UPZV",
+   "CRCK",
+   "DEHY",
+   "TIPJ"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for REFN, UPZV, CRCK, DEHY, TIPJ"
+ },
+ {
+  "id": "c034",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EMTN",
+   "RAIL",
+   "MAPL",
+   "TRAK",
+   "EMEX",
+   "ASBS"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for EMTN, RAIL, MAPL, TRAK, EMEX, ASBS"
+ },
+ {
+  "id": "c035",
+  "template": "perf",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CEVG",
+   "RIOO",
+   "MEZE",
+   "QUGN"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for CEVG, RIOO, MEZE, QUGN"
+ },
+ {
+  "id": "c036",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Home Improvement Retail",
+  "symbols": [
+   "VARP",
+   "LAMG",
+   "LUMB",
+   "HMBL",
+   "NOXK",
+   "ONMX"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for VARP, LAMG, LUMB, HMBL, NOXK, ONMX"
+ },
+ {
+  "id": "c037",
+  "template": "perf",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TILV",
+   "DUKJ",
+   "JUKD",
+   "CEKX"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TILV, DUKJ, JUKD, CEKX"
+ },
+ {
+  "id": "c038",
+  "template": "perf",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Machinery",
+  "symbols": [
+   "CEVM",
+   "TRAC",
+   "GEAR",
+   "LIFT",
+   "EMEM",
+   "DEYU"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for CEVM, TRAC, GEAR, LIFT, EMEM, DEYU"
+ },
+ {
+  "id": "c039",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "REITs",
+  "symbols": [
+   "DOCK",
+   "MALL",
+   "TOWR",
+   "ROOF",
+   "ZEDY",
+   "PRVR"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for DOCK, MALL, TOWR, ROOF, ZEDY, PRVR"
+ },
+ {
+  "id": "c040",
+  "template": "perf",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "LGCP",
+   "SMCP",
+   "TBND",
+   "GOLD"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for LGCP, SMCP, TBND, GOLD"
+ },
+ {
+  "id": "c041",
+  "template": "perf",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TECF",
+   "FINF",
+   "HLTF",
+   "ENRF"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for TECF, FINF, HLTF, ENRF"
+ },
+ {
+  "id": "c042",
+  "template": "perf",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "APSE",
+   "HODG",
+   "PNTS",
+   "KECA",
+   "BRDM"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for APSE, HODG, PNTS, KECA, BRDM"
+ },
+ {
+  "id": "c043",
+  "template": "perf",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YAGV",
+   "PNTH",
+   "ORCH"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for YAGV, PNTH, ORCH"
+ },
+ {
+  "id": "c044",
+  "template": "perf",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c045",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAUY",
+   "FIBR",
+   "COSH",
+   "DUJN",
+   "BRDM"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for LAUY, FIBR, COSH, DUJN, BRDM"
+ },
+ {
+  "id": "c046",
+  "template": "perf",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPKA",
+   "QUGN",
+   "CEVG",
+   "MEZE"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for UPKA, QUGN, CEVG, MEZE"
+ },
+ {
+  "id": "c047",
+  "template": "perf",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPFP",
+   "CALL",
+   "LAUY",
+   "NOHA",
+   "DUJN"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for UPFP, CALL, LAUY, NOHA, DUJN"
+ },
+ {
+  "id": "c048",
+  "template": "perf",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GOLD",
+   "SLVR",
+   "TBND"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for GOLD, SLVR, TBND"
+ },
+ {
+  "id": "c049",
+  "template": "drawdown",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "JUMS",
+   "UPKA",
+   "WIEU",
+   "FORG",
+   "QUGN",
+   "ALOY"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for JUMS, UPKA, WIEU, FORG, QUGN, ALOY"
+ },
+ {
+  "id": "c050",
+  "template": "drawdown",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUVX",
+   "DEHY",
+   "TIPJ",
+   "DENY"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for DUVX, DEHY, TIPJ, DENY"
+ },
+ {
+  "id": "c051",
+  "template": "drawdown",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FAGD",
+   "UPKA",
+   "YLDR",
+   "NRDK",
+   "PRHL"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for FAGD, UPKA, YLDR, NRDK, PRHL"
+ },
+ {
+  "id": "c052",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MEVP",
+   "QUJK",
+   "GARD",
+   "ANCR",
+   "FINF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for MEVP, QUJK, GARD, ANCR, FINF"
+ },
+ {
+  "id": "c053",
+  "template": "drawdown",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SCRN",
+   "EMUS",
+   "EMZN"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for SCRN, EMUS, EMZN"
+ },
+ {
+  "id": "c054",
+  "template": "drawdown",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Household Products",
+  "symbols": [
+   "ASEU",
+   "TOWL",
+   "EVYR",
+   "BRSH",
+   "REWA"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for ASEU, TOWL, EVYR, BRSH, REWA"
+ },
+ {
+  "id": "c055",
+  "template": "drawdown",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "STNT",
+   "ASNK",
+   "TIJZ",
+   "PRHJ",
+   "SUEJ",
+   "VITL"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for STNT, ASNK, TIJZ, PRHJ, SUEJ, VITL"
+ },
+ {
+  "id": "c056",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Lodging",
+  "symbols": [
+   "HRBR",
+   "BAYH",
+   "SKYL",
+   "WAVE",
+   "ORCH"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for HRBR, BAYH, SKYL, WAVE, ORCH"
+ },
+ {
+  "id": "c057",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REUC",
+   "COEC",
+   "JUBL",
+   "FINF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for REUC, COEC, JUBL, FINF"
+ },
+ {
+  "id": "c058",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CABL",
+   "IRMV",
+   "RACK",
+   "NOSV"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for CABL, IRMV, RACK, NOSV"
+ },
+ {
+  "id": "c059",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUJN",
+   "NOHA",
+   "UPFP",
+   "FIBR"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for DUJN, NOHA, UPFP, FIBR"
+ },
+ {
+  "id": "c060",
+  "template": "drawdown",
+  "style": "list",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "HLTF",
+   "UTLF",
+   "DEFF"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for HLTF, UTLF, DEFF"
+ },
+ {
+  "id": "c061",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "VOLT",
+   "NOZK",
+   "MTRW",
+   "AXLE",
+   "CYCF"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for VOLT, NOZK, MTRW, AXLE, CYCF"
+ },
+ {
+  "id": "c062",
+  "template": "drawdown",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FIBR",
+   "UPFP",
+   "NOHA",
+   "COSH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for FIBR, UPFP, NOHA, COSH"
+ },
+ {
+  "id": "c063",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TIAD",
+   "WIVC",
+   "ONYS",
+   "ZEDY",
+   "REIF"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for TIAD, WIVC, ONYS, ZEDY, REIF"
+ },
+ {
+  "id": "c064",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "REITs",
+  "symbols": [
+   "MALL",
+   "TOWR",
+   "ZEDY",
+   "DOCK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for MALL, TOWR, ZEDY, DOCK"
+ },
+ {
+  "id": "c065",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUJN",
+   "LAUY",
+   "FIBR",
+   "CALL"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for DUJN, LAUY, FIBR, CALL"
+ },
+ {
+  "id": "c066",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TANK",
+   "DEHY",
+   "FLAR",
+   "BRIT",
+   "SUDS"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for TANK, DEHY, FLAR, BRIT, SUDS"
+ },
+ {
+  "id": "c067",
+  "template": "drawdown",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "STRD",
+   "THRD",
+   "LACE",
+   "EVND",
+   "CYCF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for STRD, THRD, LACE, EVND, CYCF"
+ },
+ {
+  "id": "c068",
+  "template": "drawdown",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FXIT",
+   "GRDN",
+   "IRLZ",
+   "PAVR",
+   "VARP",
+   "NOXK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for FXIT, GRDN, IRLZ, PAVR, VARP, NOXK"
+ },
+ {
+  "id": "c069",
+  "template": "drawdown",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YABH",
+   "RIGS",
+   "CALL"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for YABH, RIGS, CALL"
+ },
+ {
+  "id": "c070",
+  "template": "drawdown",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOGP",
+   "UMBR",
+   "KEKE",
+   "QUJK",
+   "MEVP"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for NOGP, UMBR, KEKE, QUJK, MEVP"
+ },
+ {
+  "id": "c071",
+  "template": "drawdown",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRHL",
+   "PXLS",
+   "ZEMY"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for PRHL, PXLS, ZEMY"
+ },
+ {
+  "id": "c072",
+  "template": "drawdown",
+  "style": "dict",
+  "label": "profile",
+  "rule": "peer",
+  "peer_industry": "Banks",
+  "symbols": [
+   "CNTR",
+   "DEML",
+   "ASXB",
+   "TRST"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for CNTR, DEML, ASXB, TRST"
+ },
+ {
+  "id": "c073",
+  "template": "vol",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MOLC",
+   "CURA",
+   "TIAV",
+   "TABL",
+   "BRIT"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for MOLC, CURA, TIAV, TABL, BRIT"
+ },
+ {
+  "id": "c074",
+  "template": "vol",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Insurance",
+  "symbols": [
+   "DEEH",
+   "NOGP",
+   "ANCR",
+   "GARD",
+   "MEVP",
+   "GRMC"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for DEEH, NOGP, ANCR, GARD, MEVP, GRMC"
+ },
+ {
+  "id": "c075",
+  "template": "vol",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAMG",
+   "SUFX",
+   "DOCK",
+   "REUC",
+   "AXLE"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for LAMG, SUFX, DOCK, REUC, AXLE"
+ },
+ {
+  "id": "c076",
+  "template": "vol",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TECF",
+   "FINF",
+   "HLTF",
+   "ENRF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for TECF, FINF, HLTF, ENRF"
+ },
+ {
+  "id": "c077",
+  "template": "vol",
+  "style": "list",
+  "label": "profile",
+  "rule": "peer",
+  "peer_industry": "Medical Devices",
+  "symbols": [
+   "TIJZ",
+   "SCAN",
+   "SUEJ",
+   "SUTR",
+   "UPVC",
+   "PRHJ"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for TIJZ, SCAN, SUEJ, SUTR, UPVC, PRHJ"
+ },
+ {
+  "id": "c078",
+  "template": "vol",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "STAK",
+   "LOOP",
+   "SYNC",
+   "EVXV",
+   "APST",
+   "TEUT"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for STAK, LOOP, SYNC, EVXV, APST, TEUT"
+ },
+ {
+  "id": "c079",
+  "template": "vol",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "RIOO",
+   "IRMV",
+   "PRGH",
+   "DENY",
+   "DUKM"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for RIOO, IRMV, PRGH, DENY, DUKM"
+ },
+ {
+  "id": "c080",
+  "template": "vol",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BULK",
+   "CART",
+   "PNTR"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for BULK, CART, PNTR"
+ },
+ {
+  "id": "c081",
+  "template": "vol",
+  "style": "list",
+  "label": "profile",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "LGCP",
+   "SMCP",
+   "TBND",
+   "GOLD"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for LGCP, SMCP, TBND, GOLD"
+ },
+ {
+  "id": "c082",
+  "template": "vol",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRDM",
+   "SMCP",
+   "INTL",
+   "EMKT"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for BRDM, SMCP, INTL, EMKT"
+ },
+ {
+  "id": "c083",
+  "template": "vol",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LGCP",
+   "SMCP",
+   "TBND",
+   "GOLD"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for LGCP, SMCP, TBND, GOLD"
+ },
+ {
+  "id": "c084",
+  "template": "vol",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "TBND",
+   "CBND",
+   "HYLD",
+   "SHRT"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for TBND, CBND, HYLD, SHRT"
+ },
+ {
+  "id": "c085",
+  "template": "vol",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "TBND",
+   "CBND",
+   "HYLD",
+   "SHRT"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for TBND, CBND, HYLD, SHRT"
+ },
+ {
+  "id": "c086",
+  "template": "vol",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CODX",
+   "PXLS",
+   "ZEDZ",
+   "STAK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for CODX, PXLS, ZEDZ, STAK"
+ },
+ {
+  "id": "c087",
+  "template": "vol",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c088",
+  "template": "vol",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EMEX",
+   "RAIL",
+   "CEPY"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for EMEX, RAIL, CEPY"
+ },
+ {
+  "id": "c089",
+  "template": "vol",
+  "style": "list",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "TBND",
+   "CBND",
+   "HYLD",
+   "SHRT"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for TBND, CBND, HYLD, SHRT"
+ },
+ {
+  "id": "c090",
+  "template": "vol",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "JETS",
+   "ORBT",
+   "QUPE",
+   "KEYB",
+   "RADR"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for JETS, ORBT, QUPE, KEYB, RADR"
+ },
+ {
+  "id": "c091",
+  "template": "vol",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "Aerospace & Defense",
+  "symbols": [
+   "IRKG",
+   "WING",
+   "JETS",
+   "RADR"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for IRKG, WING, JETS, RADR"
+ },
+ {
+  "id": "c092",
+  "template": "vol",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GRVD",
+   "REWA",
+   "PURE",
+   "TISH",
+   "WICH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for GRVD, REWA, PURE, TISH, WICH"
+ },
+ {
+  "id": "c093",
+  "template": "table",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LUMB",
+   "LAMG",
+   "ASUW",
+   "HMBL"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for LUMB, LAMG, ASUW, HMBL"
+ },
+ {
+  "id": "c094",
+  "template": "table",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REGU",
+   "ORCH",
+   "ELMS",
+   "BAYH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for REGU, ORCH, ELMS, BAYH"
+ },
+ {
+  "id": "c095",
+  "template": "table",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAWC",
+   "STRD",
+   "APBD",
+   "REGB"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for LAWC, STRD, APBD, REGB"
+ },
+ {
+  "id": "c096",
+  "template": "table",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CITR",
+   "VALP",
+   "FIZZ",
+   "BRWD",
+   "DEFF"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for CITR, VALP, FIZZ, BRWD, DEFF"
+ },
+ {
+  "id": "c097",
+  "template": "table",
+  "style": "list",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "Media",
+  "symbols": [
+   "REEL",
+   "YABH",
+   "PAGE"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for REEL, YABH, PAGE"
+ },
+ {
+  "id": "c098",
+  "template": "table",
+  "style": "list",
+  "label": "ticker",
+  "rule": "peer",
+  "peer_industry": "Electric Utilities",
+  "symbols": [
+   "GRID",
+   "WATT",
+   "LARW"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for GRID, WATT, LARW"
+ },
+ {
+  "id": "c099",
+  "template": "table",
+  "style": "dict",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "CYCF",
+   "DEFF",
+   "UTLF",
+   "REIF"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for CYCF, DEFF, UTLF, REIF"
+ },
+ {
+  "id": "c100",
+  "template": "table",
+  "style": "list",
+  "label": "profile",
+  "rule": "peer",
+  "peer_industry": "Household Products",
+  "symbols": [
+   "ASEU",
+   "REWA",
+   "PURE",
+   "TISH",
+   "WICH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for ASEU, REWA, PURE, TISH, WICH"
+ },
+ {
+  "id": "c101",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MEZE",
+   "INGT",
+   "ALOY",
+   "QUGN",
+   "WIEU",
+   "RIOO"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for MEZE, INGT, ALOY, QUGN, WIEU, RIOO"
+ },
+ {
+  "id": "c102",
+  "template": "table",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUKM",
+   "COSH",
+   "SGNL",
+   "CALL"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for DUKM, COSH, SGNL, CALL"
+ },
+ {
+  "id": "c103",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAUY",
+   "DUJN",
+   "FIBR",
+   "COSH",
+   "UPFP",
+   "SGNL"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for LAUY, DUJN, FIBR, COSH, UPFP, SGNL"
+ },
+ {
+  "id": "c104",
+  "template": "table",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SUTR",
+   "VITL",
+   "SCAN",
+   "HLTF"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for SUTR, VITL, SCAN, HLTF"
+ },
+ {
+  "id": "c105",
+  "template": "table",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MALL",
+   "ROOF",
+   "TIAD",
+   "WIVC",
+   "REIF"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for MALL, ROOF, TIAD, WIVC, REIF"
+ },
+ {
+  "id": "c106",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DIME",
+   "PRTL",
+   "UPWF",
+   "ALPN",
+   "DEFF"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for DIME, PRTL, UPWF, ALPN, DEFF"
+ },
+ {
+  "id": "c107",
+  "template": "table",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REEL",
+   "PAGE",
+   "YABH"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for REEL, PAGE, YABH"
+ },
+ {
+  "id": "c108",
+  "template": "table",
+  "style": "list",
+  "label": "name",
+  "rule": "peer",
+  "peer_industry": "Software",
+  "symbols": [
+   "QURY",
+   "BYTE",
+   "APST",
+   "PXLS"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for QURY, BYTE, APST, PXLS"
+ },
+ {
+  "id": "c109",
+  "template": "table",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "WAFR",
+   "PRFZ",
+   "PRCZ",
+   "QUJH"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for WAFR, PRFZ, PRCZ, QUJH"
+ },
+ {
+  "id": "c110",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NANO",
+   "EVGF",
+   "CHPS",
+   "FAGD",
+   "QUJH",
+   "PRCZ"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for NANO, EVGF, CHPS, FAGD, QUJH, PRCZ"
+ },
+ {
+  "id": "c111",
+  "template": "table",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FOLI",
+   "COEC",
+   "WINE",
+   "YLDR",
+   "BLKS",
+   "REUC"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for FOLI, COEC, WINE, YLDR, BLKS, REUC"
+ },
+ {
+  "id": "c112",
+  "template": "table",
+  "style": "list",
+  "label": "profile",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "c113",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPPS",
+   "EMRC",
+   "ASJZ",
+   "REEL",
+   "YABH",
+   "TIDF"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for UPPS, EMRC, ASJZ, REEL, YABH, TIDF"
+ },
+ {
+  "id": "c114",
+  "template": "table",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CODX",
+   "NOVA",
+   "BYTE",
+   "STAK",
+   "TECF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for CODX, NOVA, BYTE, STAK, TECF"
+ },
+ {
+  "id": "c115",
+  "template": "table",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TECF",
+   "FINF",
+   "HLTF",
+   "ENRF"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for TECF, FINF, HLTF, ENRF"
+ },
+ {
+  "id": "c116",
+  "template": "table",
+  "style": "list",
+  "label": "ticker",
+  "rule": "etf_only",
+  "peer_industry": null,
+  "symbols": [
+   "TBND",
+   "CBND",
+   "HYLD",
+   "SHRT"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for TBND, CBND, HYLD, SHRT"
+ },
+ {
+  "id": "c117",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GARD",
+   "UMBR",
+   "GRMC",
+   "ANCR"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for GARD, UMBR, GRMC, ANCR"
+ },
+ {
+  "id": "c118",
+  "template": "growth",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FORG",
+   "INGT",
+   "MEZE",
+   "JUMS",
+   "QUGN"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for FORG, INGT, MEZE, JUMS, QUGN"
+ },
+ {
+  "id": "c119",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "VOLC",
+   "WATT",
+   "CEKX",
+   "DUKJ",
+   "ASVR",
+   "JUKD"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for VOLC, WATT, CEKX, DUKJ, ASVR, JUKD"
+ },
+ {
+  "id": "c120",
+  "template": "growth",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DENY",
+   "SHLD",
+   "LOOP"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for DENY, SHLD, LOOP"
+ },
+ {
+  "id": "c121",
+  "template": "growth",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EMRC",
+   "PRNT",
+   "DEHL",
+   "LUMB",
+   "WING"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for EMRC, PRNT, DEHL, LUMB, WING"
+ },
+ {
+  "id": "c122",
+  "template": "growth",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YAGV",
+   "TOOL",
+   "SHLD"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for YAGV, TOOL, SHLD"
+ },
+ {
+  "id": "c123",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ASBS",
+   "DUNT",
+   "YABH",
+   "LAMG",
+   "SYNC"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for ASBS, DUNT, YABH, LAMG, SYNC"
+ },
+ {
+  "id": "c124",
+  "template": "growth",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TISH",
+   "TOWL",
+   "SUDS",
+   "BRSH"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for TISH, TOWL, SUDS, BRSH"
+ },
+ {
+  "id": "c125",
+  "template": "growth",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FAGD",
+   "EVGF",
+   "DUBL"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for FAGD, EVGF, DUBL"
+ },
+ {
+  "id": "c126",
+  "template": "growth",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YLDR",
+   "FOLI",
+   "WINE"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for YLDR, FOLI, WINE"
+ },
+ {
+  "id": "c127",
+  "template": "growth",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAWC",
+   "EVND",
+   "REGB",
+   "KNIT",
+   "DENM",
+   "THRD"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for LAWC, EVND, REGB, KNIT, DENM, THRD"
+ },
+ {
+  "id": "c128",
+  "template": "growth",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MOLX",
+   "GRAN",
+   "KEPL",
+   "KECA",
+   "RESN",
+   "PNTS"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for MOLX, GRAN, KEPL, KECA, RESN, PNTS"
+ },
+ {
+  "id": "c129",
+  "template": "growth",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BLKS",
+   "WINE",
+   "YLDR",
+   "IRVA",
+   "FOLI",
+   "REUC"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for BLKS, WINE, YLDR, IRVA, FOLI, REUC"
+ },
+ {
+  "id": "c130",
+  "template": "growth",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "QURY",
+   "EVXV",
+   "PRHL",
+   "BYTE",
+   "CODX",
+   "PXLS"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for QURY, EVXV, PRHL, BYTE, CODX, PXLS"
+ },
+ {
+  "id": "c131",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DEML",
+   "TIJZ",
+   "TOWL"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for DEML, TIJZ, TOWL"
+ },
+ {
+  "id": "c132",
+  "template": "growth",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ETCH",
+   "PRCZ",
+   "DUBL",
+   "GATE"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for ETCH, PRCZ, DUBL, GATE"
+ },
+ {
+  "id": "c133",
+  "template": "growth",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPFP",
+   "NOHA",
+   "DUJN",
+   "DUKM",
+   "FIBR"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for UPFP, NOHA, DUJN, DUKM, FIBR"
+ },
+ {
+  "id": "c134",
+  "template": "growth",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EMUS",
+   "HODG",
+   "CLDX",
+   "QUPE",
+   "ORBT"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for EMUS, HODG, CLDX, QUPE, ORBT"
+ },
+ {
+  "id": "c135",
+  "template": "growth",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SAKR",
+   "ORBT",
+   "DUKM",
+   "TRST"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for SAKR, ORBT, DUKM, TRST"
+ },
+ {
+  "id": "c136",
+  "template": "growth",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INGT",
+   "UPKA",
+   "WIEU",
+   "QUGN",
+   "ALOY",
+   "MEZE"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for INGT, UPKA, WIEU, QUGN, ALOY, MEZE"
+ },
+ {
+  "id": "c137",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EVBR",
+   "REUC",
+   "YLDR"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for EVBR, REUC, YLDR"
+ },
+ {
+  "id": "c138",
+  "template": "growth",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FORG",
+   "JUMS",
+   "RIOO"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for FORG, JUMS, RIOO"
+ },
+ {
+  "id": "c139",
+  "template": "growth",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "APSE",
+   "MOLX",
+   "HODG",
+   "KEPL",
+   "PNTS",
+   "KECA"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for APSE, MOLX, HODG, KEPL, PNTS, KECA"
+ },
+ {
+  "id": "c140",
+  "template": "growth",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRDG",
+   "ORCH",
+   "PNTR",
+   "ORBT",
+   "BEEG"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for BRDG, ORCH, PNTR, ORBT, BEEG"
+ },
+ {
+  "id": "c141",
+  "template": "margin",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TOWL",
+   "BRSH",
+   "WICH",
+   "REWA",
+   "PURE"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for TOWL, BRSH, WICH, REWA, PURE"
+ },
+ {
+  "id": "c142",
+  "template": "margin",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "VAVN",
+   "QUHE",
+   "RIGS",
+   "JUTR",
+   "DRLL",
+   "COYT"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for VAVN, QUHE, RIGS, JUTR, DRLL, COYT"
+ },
+ {
+  "id": "c143",
+  "template": "margin",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "JUBL",
+   "BLKS",
+   "WINE",
+   "COEC",
+   "REUC"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for JUBL, BLKS, WINE, COEC, REUC"
+ },
+ {
+  "id": "c144",
+  "template": "margin",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EMHZ",
+   "KEPL",
+   "FAGD",
+   "FRSH",
+   "DUJN"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for EMHZ, KEPL, FAGD, FRSH, DUJN"
+ },
+ {
+  "id": "c145",
+  "template": "margin",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ZEMY",
+   "CURA",
+   "NOZK",
+   "HOYF",
+   "STAK"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for ZEMY, CURA, NOZK, HOYF, STAK"
+ },
+ {
+  "id": "c146",
+  "template": "margin",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRIT",
+   "RXLY",
+   "TABL",
+   "TIAV"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for BRIT, RXLY, TABL, TIAV"
+ },
+ {
+  "id": "c147",
+  "template": "margin",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "RACK",
+   "NOSV",
+   "PRNT",
+   "EMUS",
+   "CABL",
+   "DSKT"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for RACK, NOSV, PRNT, EMUS, CABL, DSKT"
+ },
+ {
+  "id": "c148",
+  "template": "margin",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CLDX",
+   "BYTE",
+   "PXLS",
+   "QURY"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for CLDX, BYTE, PXLS, QURY"
+ },
+ {
+  "id": "c149",
+  "template": "margin",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CRCK",
+   "UPZV",
+   "TANK",
+   "DUVX",
+   "VAPZ"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for CRCK, UPZV, TANK, DUVX, VAPZ"
+ },
+ {
+  "id": "c150",
+  "template": "margin",
+  "style": "dict",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "JUWA",
+   "NOAY",
+   "YAFC",
+   "BRWD",
+   "CEWS"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for JUWA, NOAY, YAFC, BRWD, CEWS"
+ },
+ {
+  "id": "c151",
+  "template": "margin",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRHJ",
+   "ASNK",
+   "UPVC",
+   "VITL"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for PRHJ, ASNK, UPVC, VITL"
+ },
+ {
+  "id": "c152",
+  "template": "margin",
+  "style": "var",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUKM",
+   "FIBR",
+   "COSH",
+   "SGNL",
+   "CALL",
+   "DUJN"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for DUKM, FIBR, COSH, SGNL, CALL, DUJN"
+ },
+ {
+  "id": "c153",
+  "template": "margin",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BULK",
+   "PRTL",
+   "ALPN",
+   "CART",
+   "NOXP"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for BULK, PRTL, ALPN, CART, NOXP"
+ },
+ {
+  "id": "c154",
+  "template": "margin",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "UPWF",
+   "NOXP",
+   "BULK",
+   "ASTL"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for UPWF, NOXP, BULK, ASTL"
+ },
+ {
+  "id": "c155",
+  "template": "margin",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOSV",
+   "CLDX",
+   "KETK"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for NOSV, CLDX, KETK"
+ },
+ {
+  "id": "c156",
+  "template": "margin",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "FLAR",
+   "QUKP",
+   "EMAP",
+   "COYT"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for FLAR, QUKP, EMAP, COYT"
+ },
+ {
+  "id": "c157",
+  "template": "margin",
+  "style": "var",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LIFT",
+   "BIFJ",
+   "EMHZ",
+   "EMEM",
+   "HOFZ"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for LIFT, BIFJ, EMHZ, EMEM, HOFZ"
+ },
+ {
+  "id": "c158",
+  "template": "margin",
+  "style": "dict",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MOLX",
+   "KECA",
+   "APFR",
+   "PNTS",
+   "RESN",
+   "HODG"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for MOLX, KECA, APFR, PNTS, RESN, HODG"
+ },
+ {
+  "id": "c159",
+  "template": "margin",
+  "style": "var",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOAY",
+   "HOFZ",
+   "CALL"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for NOAY, HOFZ, CALL"
+ },
+ {
+  "id": "c160",
+  "template": "margin",
+  "style": "dict",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRVR",
+   "WIVC",
+   "ZEDY"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for PRVR, WIVC, ZEDY"
+ },
+ {
+  "id": "c161",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DEHL",
+   "CRST",
+   "ORCH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "CYCF",
+  "description": "Equal-weight basket for DEHL, CRST, ORCH"
+ },
+ {
+  "id": "c162",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "REGB",
+   "LAWC",
+   "LACE",
+   "THRD",
+   "STRD",
+   "EVND"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "CYCF",
+  "description": "Equal-weight basket for REGB, LAWC, LACE, THRD, STRD, EVND"
+ },
+ {
+  "id": "c163",
+  "template": "basket",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EVYR",
+   "REUC",
+   "TILV"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for EVYR, REUC, TILV"
+ },
+ {
+  "id": "c164",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CEPY",
+   "YAJH",
+   "SWCH",
+   "EMTN"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for CEPY, YAJH, SWCH, EMTN"
+ },
+ {
+  "id": "c165",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YABH",
+   "TIDF",
+   "EMRC",
+   "REEL",
+   "UPBN",
+   "STRM"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for YABH, TIDF, EMRC, REEL, UPBN, STRM"
+ },
+ {
+  "id": "c166",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GRVD",
+   "ASEU",
+   "TISH",
+   "PURE",
+   "EVYR",
+   "TOWL"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "DEFF",
+  "description": "Equal-weight basket for GRVD, ASEU, TISH, PURE, EVYR, TOWL"
+ },
+ {
+  "id": "c167",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CASK",
+   "SPRG",
+   "YAFC",
+   "CEWS",
+   "ONZE"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "DEFF",
+  "description": "Equal-weight basket for CASK, SPRG, YAFC, CEWS, ONZE"
+ },
+ {
+  "id": "c168",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUKJ",
+   "LARW",
+   "GRID",
+   "AMPS"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "UTLF",
+  "description": "Equal-weight basket for DUKJ, LARW, GRID, AMPS"
+ },
+ {
+  "id": "c169",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "APTY",
+   "MINT",
+   "PNTS",
+   "CART"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for APTY, MINT, PNTS, CART"
+ },
+ {
+  "id": "c170",
+  "template": "basket",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ONZE",
+   "IRKN",
+   "KEYB",
+   "PXLS"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for ONZE, IRKN, KEYB, PXLS"
+ },
+ {
+  "id": "c171",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRVR",
+   "WISJ",
+   "ROOF"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "REIF",
+  "description": "Equal-weight basket for PRVR, WISJ, ROOF"
+ },
+ {
+  "id": "c172",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GEAR",
+   "CEVM",
+   "BOLT"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "INDF",
+  "description": "Equal-weight basket for GEAR, CEVM, BOLT"
+ },
+ {
+  "id": "c173",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "VALP",
+   "FIZZ",
+   "KIWI",
+   "NOAY"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "DEFF",
+  "description": "Equal-weight basket for VALP, FIZZ, KIWI, NOAY"
+ },
+ {
+  "id": "c174",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRGH",
+   "PNTR",
+   "ALPN",
+   "BULK",
+   "DIME",
+   "PRTL"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "bench": "DEFF",
+  "description": "Equal-weight basket for PRGH, PNTR, ALPN, BULK, DIME, PRTL"
+ },
+ {
+  "id": "c175",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TIAD",
+   "TOWR",
+   "WISJ",
+   "DOCK",
+   "WIVC"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for TIAD, TOWR, WISJ, DOCK, WIVC"
+ },
+ {
+  "id": "c176",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CEKM",
+   "FLAR",
+   "REFN"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for CEKM, FLAR, REFN"
+ },
+ {
+  "id": "c177",
+  "template": "basket",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "QUKD",
+   "SOLE",
+   "KNIT",
+   "REGB",
+   "STRD"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "CYCF",
+  "description": "Equal-weight basket for QUKD, SOLE, KNIT, REGB, STRD"
+ },
+ {
+  "id": "c178",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "VAVN",
+   "JUTR",
+   "QUKP",
+   "EMAP"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "bench": "ENRF",
+  "description": "Equal-weight basket for VAVN, JUTR, QUKP, EMAP"
+ },
+ {
+  "id": "c179",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TOWR",
+   "DRLL",
+   "VOLT",
+   "NANO"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for TOWR, DRLL, VOLT, NANO"
+ },
+ {
+  "id": "c180",
+  "template": "basket",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "STRM",
+   "ONMX",
+   "FLAR",
+   "RIGS"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "bench": "BRDM",
+  "description": "Equal-weight basket for STRM, ONMX, FLAR, RIGS"
+ },
+ {
+  "id": "c181",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUZR"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "ma": 200,
+  "description": "Price and moving average for DUZR"
+ },
+ {
+  "id": "c182",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "WATT"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for WATT"
+ },
+ {
+  "id": "c183",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LAWK"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for LAWK"
+ },
+ {
+  "id": "c184",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRVR"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for PRVR"
+ },
+ {
+  "id": "c185",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DUJN"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for DUJN"
+ },
+ {
+  "id": "c186",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TILV"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for TILV"
+ },
+ {
+  "id": "c187",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MALL"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for MALL"
+ },
+ {
+  "id": "c188",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MEVP"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for MEVP"
+ },
+ {
+  "id": "c189",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "APFR"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for APFR"
+ },
+ {
+  "id": "c190",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MTRW"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for MTRW"
+ },
+ {
+  "id": "c191",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TANK"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for TANK"
+ },
+ {
+  "id": "c192",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRSH"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for BRSH"
+ },
+ {
+  "id": "c193",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ASTL"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "ma": 200,
+  "description": "Price and moving average for ASTL"
+ },
+ {
+  "id": "c194",
+  "template": "single",
+  "style": "list",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BOLT"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 10,
+  "description": "Price and moving average for BOLT"
+ },
+ {
+  "id": "c195",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "TIPJ"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for TIPJ"
+ },
+ {
+  "id": "c196",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "QUKP"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for QUKP"
+ },
+ {
+  "id": "c197",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "APBD"
+  ],
+  "start": "2018-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for APBD"
+ },
+ {
+  "id": "c198",
+  "template": "single",
+  "style": "list",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRVR"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for PRVR"
+ },
+ {
+  "id": "c199",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "COCC"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "ma": 40,
+  "description": "Price and moving average for COCC"
+ },
+ {
+  "id": "c200",
+  "template": "single",
+  "style": "list",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NRDK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "ma": 200,
+  "description": "Price and moving average for NRDK"
+ }
+]

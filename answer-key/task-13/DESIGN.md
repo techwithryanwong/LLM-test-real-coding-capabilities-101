@@ -77,6 +77,16 @@ redraws, checked against a reference implementation on what is **drawn**.
 Automatic zeros: edited tests / vendor / library code, hard-coded chart ids or tickers, a check that is simply
 turned off, refusing everything.
 
+## As built (23 Dec 2026)
+
+- Vendor data: 308 symbols (26 industries, 8 foreign filers, 20 ETFs), 1.59 M daily price rows, 24.7 k statement
+  rows; builds in about 7 s. Tickers and companies are fictional (HRBR, NOVA …), so the ticket names those.
+- Library: 200 charts (perf 48, drawdown 24, vol 20, table 24, growth 24, margin 20, basket 20, single 20); 64
+  start in 2004; 18 peer-filtered, 12 fund-only. Hidden: 30 charts in a "positional variable" style.
+- Generator and reference: `build/templates.py`, `build/make_library.py`. Grader: `grader/python/grade.py`
+  (2,066 cases, about 80 s) and `tests/test_hidden_grader.py` (a 60-chart sample, used by verify-all.sh).
+- Results: starter 26.2 / 80, reference 77.9 / 80; see answer.md for partial fixes.
+
 ## Build plan
 
 1. `fakevendor` data generator + server (extend the existing sketch).

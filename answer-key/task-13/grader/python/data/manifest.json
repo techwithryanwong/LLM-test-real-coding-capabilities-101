@@ -1,0 +1,14 @@
+{
+ "fakevendor/__init__.py": "490f9ae64d1aa3f303a8bd2756c020e4d9e4f69bd5cd17e0ea353fd2daa1140c",
+ "fakevendor/__main__.py": "83f2cf67ca88e62621b6b0d16fbe4d4663dc72c44652a04b943f1574d26207c5",
+ "fakevendor/data.py": "2e8152a5994d54f856dc76a3b868634ff93e299082142729325631a525047e4f",
+ "fakevendor/server.py": "86f432e123ef5cd91d574252507da28b52849fcc33242c035c0dfd7bff7af319",
+ "data/library.json": "b319a2d66a4893c8e520fc40c795e13b59e02402d2f893da79eaeb418c4281b3",
+ "tests/test_client.py": "ca2f266d48d0fcd21f573cdfa4bfcc6b79b7236a4fd25655245033de58980e99",
+ "tests/test_patch.py": "1fc73b0c1840e9b16eaa870f2e7312a7c078b192b9323265804810ad6d9ef9ba",
+ "tests/test_redraw.py": "e4ee9c00b9becadeb26b3cef79e7f76d53d7ae035728efec155b40f2acea6ac4",
+ "tests/test_controls.py": "ed502e97a0853838ae6204a0fbe7fd678f0ca65688a95929b00b2c221ec1123f",
+ "tests/test_api.py": "4e7cd05642a6a7203d8609cd33d9c739b693a22f21b1e27b5ef5c8c4b20e468b",
+ "tests/test_ticket.py": "7db3e4e7fc26acf759a78ce0ae0f71dbaf531382ac0a1d8ca6b7a7b16092e48d",
+ "tests/support.py": "6c5407bf6b2ffaa18e5b77b2f435b7259974b9062850c431ec137b38acaffad2"
+}

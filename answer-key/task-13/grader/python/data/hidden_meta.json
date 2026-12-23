@@ -1,0 +1,651 @@
+[
+ {
+  "id": "h001",
+  "template": "table",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DEYU",
+   "EMHZ",
+   "BOLT",
+   "LIFT",
+   "EMEM",
+   "TRAC"
+  ],
+  "start": "2012-01-03",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for DEYU, EMHZ, BOLT, LIFT, EMEM, TRAC"
+ },
+ {
+  "id": "h002",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MALL",
+   "ROOF",
+   "TOWR",
+   "ONYS",
+   "REIF"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for MALL, ROOF, TOWR, ONYS, REIF"
+ },
+ {
+  "id": "h003",
+  "template": "margin",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LARW",
+   "GRID",
+   "DUKJ",
+   "AMPS"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for LARW, GRID, DUKJ, AMPS"
+ },
+ {
+  "id": "h004",
+  "template": "growth",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOGP",
+   "KEKE",
+   "DEEH",
+   "GRMC",
+   "UMBR",
+   "ANCR"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Revenue growth for NOGP, KEKE, DEEH, GRMC, UMBR, ANCR"
+ },
+ {
+  "id": "h005",
+  "template": "vol",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YABH",
+   "PAGE",
+   "EMRC",
+   "STRM",
+   "UPPS",
+   "UPBN"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Rolling volatility for YABH, PAGE, EMRC, STRM, UPPS, UPBN"
+ },
+ {
+  "id": "h006",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOJA",
+   "MOLC",
+   "BRIT",
+   "QUSU",
+   "DOSE",
+   "TIAV"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for NOJA, MOLC, BRIT, QUSU, DOSE, TIAV"
+ },
+ {
+  "id": "h007",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRNT",
+   "COSH",
+   "TRAK",
+   "COHW"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for PRNT, COSH, TRAK, COHW"
+ },
+ {
+  "id": "h008",
+  "template": "perf",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "MEZE",
+   "UPKA",
+   "CEVG"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for MEZE, UPKA, CEVG"
+ },
+ {
+  "id": "h009",
+  "template": "table",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "WICH",
+   "PURE",
+   "TOWL",
+   "REWA",
+   "ASEU",
+   "TISH"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for WICH, PURE, TOWL, REWA, ASEU, TISH"
+ },
+ {
+  "id": "h010",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "QUKP",
+   "EMAP",
+   "DRLL",
+   "RIGS"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for QUKP, EMAP, DRLL, RIGS"
+ },
+ {
+  "id": "h011",
+  "template": "perf",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ASTL",
+   "NOXP",
+   "FRSH"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for ASTL, NOXP, FRSH"
+ },
+ {
+  "id": "h012",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "GRVD",
+   "SUDS",
+   "TISH",
+   "TOWL",
+   "BRSH",
+   "REWA"
+  ],
+  "start": "2020-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for GRVD, SUDS, TISH, TOWL, BRSH, REWA"
+ },
+ {
+  "id": "h013",
+  "template": "margin",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SPRG",
+   "BRWD",
+   "VALP"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for SPRG, BRWD, VALP"
+ },
+ {
+  "id": "h014",
+  "template": "perf",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "BRDM",
+   "SMCP",
+   "INTL",
+   "EMKT"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for BRDM, SMCP, INTL, EMKT"
+ },
+ {
+  "id": "h015",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "YAJH",
+   "SWCH",
+   "ASBS",
+   "RAIL",
+   "MAPL",
+   "TRAK"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for YAJH, SWCH, ASBS, RAIL, MAPL, TRAK"
+ },
+ {
+  "id": "h016",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "KETK",
+   "BOLT",
+   "EVCC",
+   "DUNT"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for KETK, BOLT, EVCC, DUNT"
+ },
+ {
+  "id": "h017",
+  "template": "margin",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CEFY",
+   "BRDG",
+   "CNTR",
+   "DUNT",
+   "IRKN",
+   "MINT"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for CEFY, BRDG, CNTR, DUNT, IRKN, MINT"
+ },
+ {
+  "id": "h018",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "DRLL",
+   "VAVN",
+   "BRRL"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for DRLL, VAVN, BRRL"
+ },
+ {
+  "id": "h019",
+  "template": "margin",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SAKR",
+   "PRNT",
+   "IRMV"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for SAKR, PRNT, IRMV"
+ },
+ {
+  "id": "h020",
+  "template": "table",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "INDF",
+   "ENRF",
+   "BRDM"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for INDF, ENRF, BRDM"
+ },
+ {
+  "id": "h021",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "NOVA",
+   "QURY",
+   "PRHL",
+   "EVXV"
+  ],
+  "start": "2015-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for NOVA, QURY, PRHL, EVXV"
+ },
+ {
+  "id": "h022",
+  "template": "table",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "PRVR",
+   "ROOF",
+   "WIVC",
+   "ZEDY",
+   "ONYS"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for PRVR, ROOF, WIVC, ZEDY, ONYS"
+ },
+ {
+  "id": "h023",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CABL",
+   "SCRN",
+   "KEML",
+   "EMZN",
+   "SAKR"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for CABL, SCRN, KEML, EMZN, SAKR"
+ },
+ {
+  "id": "h024",
+  "template": "margin",
+  "style": "pos",
+  "label": "ticker",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "CRUD",
+   "EMAP",
+   "QUHE",
+   "DRLL",
+   "FLAR",
+   "RIGS"
+  ],
+  "start": "2004-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for CRUD, EMAP, QUHE, DRLL, FLAR, RIGS"
+ },
+ {
+  "id": "h025",
+  "template": "perf",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "KEKE",
+   "ANCR",
+   "MEVP",
+   "GRMC",
+   "SHLD",
+   "QUJK"
+  ],
+  "start": "2010-01-04",
+  "end": "2025-12-31",
+  "freq": "weekly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for KEKE, ANCR, MEVP, GRMC, SHLD, QUJK"
+ },
+ {
+  "id": "h026",
+  "template": "perf",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "LACE",
+   "THRD",
+   "KNIT",
+   "EVND",
+   "LAWC",
+   "QUKD"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "monthly",
+  "tags": [
+   "approved"
+  ],
+  "description": "Price performance for LACE, THRD, KNIT, EVND, LAWC, QUKD"
+ },
+ {
+  "id": "h027",
+  "template": "drawdown",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SAKR",
+   "DSKT",
+   "COCC"
+  ],
+  "start": "2015-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Drawdown from peak for SAKR, DSKT, COCC"
+ },
+ {
+  "id": "h028",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "ZEMY",
+   "BYTE",
+   "EVCC",
+   "PXLS"
+  ],
+  "start": "2019-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for ZEMY, BYTE, EVCC, PXLS"
+ },
+ {
+  "id": "h029",
+  "template": "table",
+  "style": "pos",
+  "label": "profile",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "EVND",
+   "LACE",
+   "SOLE",
+   "LAPK"
+  ],
+  "start": "2004-01-02",
+  "end": "2025-12-31",
+  "freq": "daily",
+  "tags": [
+   "approved"
+  ],
+  "description": "Trailing total returns for EVND, LACE, SOLE, LAPK"
+ },
+ {
+  "id": "h030",
+  "template": "margin",
+  "style": "pos",
+  "label": "name",
+  "rule": null,
+  "peer_industry": null,
+  "symbols": [
+   "SHLD",
+   "DEEH",
+   "GARD",
+   "UMBR",
+   "QUJK"
+  ],
+  "start": "2018-01-01",
+  "end": "2025-12-31",
+  "freq": null,
+  "tags": [
+   "approved"
+  ],
+  "description": "Net margin for SHLD, DEEH, GARD, UMBR, QUJK"
+ }
+]

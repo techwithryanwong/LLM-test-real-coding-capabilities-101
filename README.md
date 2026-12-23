@@ -53,7 +53,7 @@ fix them under the same rules a real engineer would face:
 
 ## The task suite
 
-Twelve tasks. Tasks 01–07 each have a Go and a TypeScript variant of the same product scenario; tasks 08–12 are Python only:
+Thirteen tasks. Tasks 01–07 each have a Go and a TypeScript variant of the same product scenario; tasks 08–13 are Python only:
 
 | # | Folder | Focus |
 | --- | --- | --- |
@@ -69,6 +69,7 @@ Twelve tasks. Tasks 01–07 each have a Go and a TypeScript variant of the same 
 | 10 | `test/tasks/10-saved-code-ticker-rewrite` | AST rewrite of saved code, refuse when unsafe (Python) |
 | 11 | `test/tasks/11-quarterly-to-annual-bugs` | Six planted data-correctness bugs: fiscal years, restatements, rescaling (Python) |
 | 12 | `test/tasks/12-silent-row-cap` | Vendor silently caps rows; windowed fetch with cut-off detection (Python) |
+| 13 | `test/tasks/13-chart-controls-incident` | Multi-layer incident: patcher, checks, client cap and controls; refuse-not-force trap; graded on 2,066 redraws (Python) |
 
 ## Repository layout
 

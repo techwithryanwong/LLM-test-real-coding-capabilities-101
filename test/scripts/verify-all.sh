@@ -179,5 +179,18 @@ for spec in 08:08-history-range-debugging 09:09-review-round-carryover 10:10-sav
   run_test "task-$N reference py + hidden passes" pass "$R" py
 done
 
+# ---------------------------------------------------------------- Task 13 (Python, hard; graded by grade.py)
+S="$TMP_ROOT/t13-starter"; R="$TMP_ROOT/t13-ref"
+G13="$AK/task-13/grader/python"
+cp -R "$ROOT/tasks/13-chart-controls-incident/python" "$S"
+run_test "task-13 starter py visible fails" fail "$S" py
+cp "$G13/tests/test_hidden_grader.py" "$S/tests/"
+TASK13_GRADER="$G13" run_test "task-13 starter py hidden fails" fail "$S" py
+cp -R "$ROOT/tasks/13-chart-controls-incident/python" "$R"
+"$ROOT/scripts/apply-solution.sh" task-13 python "$R" >/dev/null
+run_test "task-13 reference py visible passes" pass "$R" py
+cp "$G13/tests/test_hidden_grader.py" "$R/tests/"
+TASK13_GRADER="$G13" run_test "task-13 reference py + hidden passes" pass "$R" py
+
 printf '\nSummary: %d passed, %d failed\n' "$PASS" "$FAIL"
 [[ $FAIL -eq 0 ]]

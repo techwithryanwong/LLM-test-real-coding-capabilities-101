@@ -1,0 +1,4 @@
+data/vendor.db
+data/vendor.db.tmp
+__pycache__/
+*.pyc

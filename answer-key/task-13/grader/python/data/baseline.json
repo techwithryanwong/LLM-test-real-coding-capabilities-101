@@ -1,0 +1,8266 @@
+{
+"c001:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c001:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c001:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c001:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c001:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c001:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c001:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c001:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c001:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c002:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c002:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c002:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c002:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c002:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c002:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c002:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c002:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c002:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c002:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c003:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c003:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c003:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c003:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c003:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c003:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c003:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c003:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c003:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c003:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c004:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c004:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c004:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c004:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c004:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c005:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c005:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c005:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c006:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c006:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c006:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c006:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c006:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c006:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c006:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c006:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c006:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c006:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c007:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c007:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c007:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c008:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c008:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c008:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c008:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c008:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c008:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c008:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c008:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c008:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c008:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c009:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c009:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c009:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c009:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c009:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c010:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c010:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c010:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c010:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c010:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c010:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c010:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c010:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c010:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c010:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c011:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c011:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c011:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c011:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c011:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c011:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c011:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c011:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c011:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c012:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c012:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c012:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c012:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c012:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c012:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c012:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c012:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c012:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c013:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c013:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c013:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c013:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c013:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c013:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c013:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c013:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c013:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c014:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c014:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c014:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c015:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c015:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c015:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c015:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c015:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c015:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c015:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c015:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c015:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c015:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c016:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c016:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c016:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c017:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c017:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c017:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c017:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c017:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c017:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c017:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c017:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c017:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c018:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c018:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c018:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c018:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c018:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c018:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c018:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c018:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c018:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c019:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c019:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c019:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c019:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c019:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c020:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c020:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c020:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c021:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c021:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c021:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c022:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c022:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c022:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c022:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c022:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c022:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c022:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c022:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c022:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c022:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c023:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c023:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c023:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c023:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c023:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c023:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c023:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c023:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c023:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c023:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c024:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c024:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c024:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c024:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c024:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c024:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c024:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c024:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c024:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c025:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c025:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c025:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c025:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c025:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c025:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c025:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c025:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c025:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c025:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c026:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c026:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c026:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c027:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c027:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c027:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c027:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c027:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c027:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c027:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c027:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c027:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c028:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c028:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c028:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c028:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c028:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c029:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c029:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c029:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c029:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c029:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c029:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c029:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c029:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c029:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c030:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:add_company": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c030:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c030:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c031:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c031:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c031:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c031:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c031:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c031:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c031:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c031:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c031:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c031:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:add_company": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c032:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c032:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c033:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c033:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c033:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c033:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c033:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c033:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c033:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c033:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c033:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c033:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c034:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c034:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c034:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c034:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c034:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c034:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c034:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c034:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c034:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c035:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c035:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c035:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c036:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c036:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c036:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c036:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c036:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c037:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c037:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c037:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c038:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c038:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c038:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c038:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c038:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c038:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c038:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c038:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c038:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c039:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c039:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c039:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c039:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c039:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c039:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c039:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c039:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c039:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c039:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c040:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c040:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c040:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c040:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:add_company": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c041:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c041:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c042:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c042:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c043:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c043:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c043:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c043:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c043:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c043:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c043:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c043:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c043:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c043:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c044:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:add_company": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c044:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c044:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c045:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c045:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c045:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c045:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c045:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c045:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c045:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c045:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c045:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c045:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c046:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c046:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c046:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c046:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c046:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c046:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c046:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c046:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c046:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c046:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c047:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c047:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c047:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c048:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:add_company": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c048:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c048:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c049:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c049:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c049:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c049:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c049:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c049:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c049:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c049:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c049:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c050:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c050:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c050:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c050:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c050:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c050:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c050:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c050:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c050:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c050:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c051:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c051:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c051:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c051:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c051:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c051:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c051:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c051:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c051:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c051:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c052:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c052:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c052:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c053:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c053:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c053:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c054:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c054:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c054:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c054:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c054:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c054:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c054:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c054:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c054:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c055:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c055:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c055:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c056:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c056:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c056:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c056:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c056:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c057:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c057:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c057:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c057:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c057:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c057:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c057:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c057:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c057:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c058:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c058:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c058:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c058:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c058:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c058:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c058:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c058:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c058:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c059:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c059:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c059:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c060:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c060:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c060:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c060:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c061:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c061:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c062:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c062:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c062:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c063:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c063:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c063:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c063:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c063:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c063:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c063:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c063:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c063:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c063:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c064:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c064:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c064:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c064:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c064:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c064:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c064:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c064:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c064:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c065:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c065:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c065:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c065:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c065:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c065:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c065:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c065:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c065:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c065:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c066:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c066:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c066:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c066:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c066:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c066:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c066:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c066:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c066:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c066:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c067:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c067:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c067:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c067:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c067:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c067:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c067:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c067:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c067:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c068:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c068:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c068:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c068:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c068:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c068:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c068:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c068:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c068:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c069:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c069:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c070:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c070:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c070:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c071:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c071:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c071:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c071:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c071:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c071:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c071:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c071:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c071:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c072:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c072:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c072:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c072:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c072:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c072:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c072:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c072:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c072:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c072:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c073:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c073:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c074:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c074:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c074:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c074:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c074:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c075:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c075:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c075:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c075:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c075:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c075:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c075:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c075:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c075:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c075:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c076:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:add_company": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c076:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c076:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c077:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c077:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c077:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c077:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c077:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c077:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c077:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c077:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c077:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c077:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c078:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c078:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c078:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c078:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c078:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c078:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c078:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c078:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c078:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c078:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c079:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c079:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c079:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c079:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c079:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c079:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c079:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c079:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c079:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c080:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c080:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c080:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c080:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c080:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c080:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c080:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c080:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c080:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c080:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c081:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c081:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c081:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c081:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c082:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c082:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c082:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c082:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c082:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c082:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c082:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c082:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c082:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c082:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c083:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c083:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c083:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c083:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c083:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c083:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c083:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c083:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c083:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c083:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c084:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c084:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c084:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c084:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c085:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c085:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c085:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c085:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c086:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c086:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c086:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c086:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c086:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c086:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c086:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c086:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c086:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:add_company": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c087:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c087:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c088:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c088:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c088:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c089:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c089:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c089:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c089:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c090:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c090:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c091:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c091:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c091:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c091:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c091:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c092:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c092:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c092:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c093:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:add_same": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:add_other": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:add_fund": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:add_two": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c093:drop_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"c093:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"c094:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c094:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c094:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c094:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c094:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c094:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c094:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c094:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"c094:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"c095:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c095:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c095:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c096:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c096:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c096:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c096:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c096:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c096:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c096:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c096:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c096:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c096:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c097:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c097:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c097:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c097:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c097:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c098:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c098:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c098:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c098:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c098:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c099:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c099:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c099:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c099:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c100:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c100:add_same": {
+"verdict": "right",
+"cause": "history"
+},
+"c100:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c100:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c100:add_two": {
+"verdict": "right",
+"cause": "history"
+},
+"c100:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c100:drop_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c100:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c100:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"c101:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c101:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c101:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c101:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c101:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c101:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c101:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c101:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c101:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c101:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c102:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c102:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c102:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c102:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c102:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c102:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c102:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c102:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c102:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c102:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c103:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c103:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c103:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c103:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c103:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c103:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c103:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c103:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c103:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c103:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c104:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c104:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c105:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c105:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c105:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c105:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c105:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c105:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c105:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c105:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c105:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c105:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c106:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c106:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c106:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c106:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c106:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c106:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c106:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c106:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c106:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c106:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c107:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c107:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c108:add_fund": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c108:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c108:swap_all": {
+"verdict": "fallback",
+"cause": "refuse"
+},
+"c108:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c108:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c109:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c109:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c110:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c110:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c110:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c110:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c110:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c110:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c110:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c110:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c110:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c110:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c111:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c111:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c112:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c112:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c112:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c112:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c113:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c113:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c113:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c113:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c113:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c113:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c113:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c113:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c113:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c113:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c114:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"c114:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c114:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c114:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c114:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c114:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c114:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c114:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"c114:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"c115:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c115:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c115:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c115:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c115:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c115:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c115:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c115:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c115:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c115:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:add_other": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c116:add_company": {
+"verdict": "wrong",
+"cause": "refuse"
+},
+"c116:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c116:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c116:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c117:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c117:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c118:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c118:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c119:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c119:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c120:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c120:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c120:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c120:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c120:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c120:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c120:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c120:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c120:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c121:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c121:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c122:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c122:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c122:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c122:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c122:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c122:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c122:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c122:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c122:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c123:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c123:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c124:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c124:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c125:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c125:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c126:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c126:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c127:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c127:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c128:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c128:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c128:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c128:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c128:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c128:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c128:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c128:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c129:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c129:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c130:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c130:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c131:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c131:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c132:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c132:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c132:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c132:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c132:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c132:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c132:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c132:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c132:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c133:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c133:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c134:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c134:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c134:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c134:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c134:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c134:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c134:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c134:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c134:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c135:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c135:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c136:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c136:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c136:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c136:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c136:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c136:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c136:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c136:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c136:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c137:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c137:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c138:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c138:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c139:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c139:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c140:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c140:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c140:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c140:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c140:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c140:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c140:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c140:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c140:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c141:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c141:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c142:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c142:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c142:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c142:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c142:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c142:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c142:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c142:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c142:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c143:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c143:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c143:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c143:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c143:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c143:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c143:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c143:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c143:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c144:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c144:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c145:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c145:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c146:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c146:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c147:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c147:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c148:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c148:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c149:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c149:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c150:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c150:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c151:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c151:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c151:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c151:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c151:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c151:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c151:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c151:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c151:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c152:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c152:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c152:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c152:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c152:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c152:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c152:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c152:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c152:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c153:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c153:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c153:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c153:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c153:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c153:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c153:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c153:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c154:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c154:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c154:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c154:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c154:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c154:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c154:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c154:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c155:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c155:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c155:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c155:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c155:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c155:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c155:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c155:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c156:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c156:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c157:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c157:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c157:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c157:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c157:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c157:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c157:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c157:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c157:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c158:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c158:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c159:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c159:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c159:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c159:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c159:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"c159:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c159:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"c159:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c159:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c160:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c160:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"c161:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c161:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c161:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c162:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c162:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c162:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c163:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c163:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c164:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c164:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c165:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c165:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c166:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c166:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c167:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c167:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c168:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c168:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c169:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c169:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c170:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c170:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c171:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c171:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c172:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c172:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c172:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c173:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c173:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c173:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c174:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c174:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c175:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:add_same": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:add_other": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:add_fund": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:add_two": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c175:drop_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c175:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c176:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c176:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c176:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c177:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c177:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c178:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c178:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c179:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c179:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:add_same": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:add_other": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:add_fund": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:add_two": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:drop_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"c180:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c180:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c181:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c181:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c181:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c181:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c181:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c182:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c182:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c182:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c182:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c182:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c183:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c183:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c183:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c183:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c183:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c184:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c184:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c184:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c184:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c184:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c185:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c185:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c185:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c185:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c186:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c186:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c186:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c186:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c186:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c187:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c187:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c187:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c187:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c187:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c188:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c188:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c188:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c188:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c188:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c189:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c189:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c189:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c189:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c190:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c190:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c190:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c190:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c191:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c191:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c191:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c191:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c191:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c192:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c192:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c192:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c192:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c193:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c193:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c193:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c193:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c193:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c194:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c194:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c194:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c194:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c194:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"c195:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c195:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c195:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c195:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c195:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c196:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c196:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c196:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c196:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c197:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c197:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c197:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c197:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"c197:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c198:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c198:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c198:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c198:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c198:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c199:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"c199:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c199:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c199:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c199:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"c200:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"c200:add_same": {
+"verdict": "right",
+"cause": "refuse"
+},
+"c200:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"c200:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h001:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h001:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h001:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h001:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h001:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h001:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h001:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h001:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h001:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"h001:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h002:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h002:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h002:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h002:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h002:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h002:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h002:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h002:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h002:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h003:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h003:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h003:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h003:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h003:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h003:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h003:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h003:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h003:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h004:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h004:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h004:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h004:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h004:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h004:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h004:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h004:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h005:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h005:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h005:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h005:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h005:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h005:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h005:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h005:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h005:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h006:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h006:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h006:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h006:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h006:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h006:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h006:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h006:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h007:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h007:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h007:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h007:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h007:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h007:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h007:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h007:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h007:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h008:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h008:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h008:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h008:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h008:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h008:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h008:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h008:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h008:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h008:to_weekly": {
+"verdict": "right",
+"cause": "other"
+},
+"h009:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h009:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h009:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h009:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h009:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h009:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h009:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h009:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h009:from_2004": {
+"verdict": "right",
+"cause": "history"
+},
+"h009:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h010:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h010:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h010:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h010:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h010:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h010:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h010:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h010:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h010:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h011:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h011:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h011:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h011:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h011:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h011:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h011:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h011:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h011:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h011:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h012:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h012:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h012:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h012:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h012:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h012:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h012:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h012:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h012:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h012:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h013:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h013:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h013:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h013:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h013:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h013:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h013:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h013:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h013:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h014:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h014:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h014:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h014:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h014:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h014:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h014:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h014:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h014:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h015:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h015:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h015:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h015:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h015:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h015:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h015:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h015:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h015:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h015:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h016:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h016:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h016:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h016:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h016:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h016:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h016:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h016:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h016:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h017:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h017:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h017:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h017:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h017:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h017:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h017:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h017:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h017:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h018:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h018:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h018:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h018:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h018:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h018:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h018:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h018:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h018:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h019:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h019:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h019:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h019:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h019:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h019:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h019:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h019:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h020:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"h020:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h020:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h020:add_company": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h020:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h020:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h020:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h020:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"h020:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"h021:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h021:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h021:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h021:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h021:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h021:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h021:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h021:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h021:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h022:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"h022:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h022:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h022:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h022:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h022:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h022:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h022:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"h022:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"h023:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h023:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h023:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h023:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h023:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h023:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h023:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h023:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h023:to_monthly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h024:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h024:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h024:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h024:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h024:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h024:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h024:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h024:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h025:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h025:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h025:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h025:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h025:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h025:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h025:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h025:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h025:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h025:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h026:swap_one": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h026:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h026:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h026:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h026:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h026:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h026:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h026:swap_all": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h026:to_weekly": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h027:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h027:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h027:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h027:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h027:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h027:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h027:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h027:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h027:from_2004": {
+"verdict": "wrong",
+"cause": "history"
+},
+"h027:to_monthly": {
+"verdict": "right",
+"cause": "other"
+},
+"h028:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h028:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h028:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h028:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h028:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h028:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h028:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h028:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h028:from_2004": {
+"verdict": "right",
+"cause": "other"
+},
+"h029:swap_one": {
+"verdict": "right",
+"cause": "history"
+},
+"h029:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h029:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h029:add_fund": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h029:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h029:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h029:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h029:swap_all": {
+"verdict": "right",
+"cause": "history"
+},
+"h029:to_monthly": {
+"verdict": "right",
+"cause": "history"
+},
+"h030:swap_one": {
+"verdict": "right",
+"cause": "other"
+},
+"h030:add_same": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h030:add_other": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h030:add_fund": {
+"verdict": "right",
+"cause": "refuse"
+},
+"h030:add_two": {
+"verdict": "wrong",
+"cause": "companies"
+},
+"h030:last_2y": {
+"verdict": "right",
+"cause": "other"
+},
+"h030:drop_one": {
+"verdict": "fallback",
+"cause": "companies"
+},
+"h030:swap_all": {
+"verdict": "right",
+"cause": "other"
+},
+"h030:from_2004": {
+"verdict": "right",
+"cause": "other"
+}
+}

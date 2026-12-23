@@ -1,0 +1,24 @@
+2025-12-18T14:02:11.384Z INFO  api       POST /charts/c001/redraw user=u_4821 body={"symbols":["HRBR","SKYL","PNTH","WAVE","NOVA"]}
+2025-12-18T14:02:11.386Z INFO  controls  chart=c001 kinds=["stock","etf"] max=12 picks=5 ok
+2025-12-18T14:02:11.402Z INFO  patch     chart=c001 swaps={} added=["NOVA"] dropped=[] report={"lists":1,"dicts":1,"strings":1}
+2025-12-18T14:02:11.415Z INFO  vendor    GET /v1/history symbol=HRBR from=2004-01-02 to=2025-12-31 status=200 rows=5000 ms=212
+2025-12-18T14:02:11.631Z INFO  vendor    GET /v1/history symbol=SKYL from=2004-01-02 to=2025-12-31 status=200 rows=5000 ms=207
+2025-12-18T14:02:11.840Z INFO  vendor    GET /v1/history symbol=PNTH from=2004-01-02 to=2025-12-31 status=200 rows=5000 ms=219
+2025-12-18T14:02:12.061Z INFO  vendor    GET /v1/history symbol=WAVE from=2004-01-02 to=2025-12-31 status=200 rows=5000 ms=201
+2025-12-18T14:02:12.263Z WARN  vendor    GET /v1/history symbol=NOVA from=2004-01-02 to=2025-12-31 status=429 retry_after=1
+2025-12-18T14:02:13.270Z INFO  vendor    GET /v1/history symbol=NOVA from=2004-01-02 to=2025-12-31 status=200 rows=5000 ms=198
+2025-12-18T14:02:13.475Z INFO  vendor    GET /v1/profile symbol=NOVA status=200 ms=41
+2025-12-18T14:02:13.522Z INFO  run       chart=c001 transform ok result_keys=["left_out","lines"] ms=31
+2025-12-18T14:02:13.540Z INFO  run       chart=c001 chart ok series=4 notes=2 ms=4
+2025-12-18T14:02:13.541Z INFO  checks    chart=c001 problems=0
+2025-12-18T14:02:13.541Z INFO  api       200 chart=c001 status=ok ms=2157
+2025-12-18T14:05:40.017Z INFO  api       POST /charts/c002/redraw user=u_4821 body={"symbols":["NOVA","CODX","BYTE","STAK","CLDX"]}
+2025-12-18T14:05:40.019Z INFO  controls  chart=c002 kinds=["stock","etf"] max=12 picks=5 ok
+2025-12-18T14:05:40.031Z INFO  patch     chart=c002 swaps={} added=["CLDX"] dropped=[] report={"lists":0,"dicts":1,"strings":1}
+2025-12-18T14:05:40.244Z INFO  vendor    GET /v1/history symbol=CLDX from=2010-01-04 to=2025-12-31 status=200 rows=4173 ms=188
+2025-12-18T14:05:40.458Z INFO  run       chart=c002 transform ok result_keys=["left_out","lines"] ms=12
+2025-12-18T14:05:40.462Z INFO  run       chart=c002 chart ok series=4 notes=1 ms=2
+2025-12-18T14:05:40.462Z INFO  checks    chart=c002 problems=0
+2025-12-18T14:05:40.463Z INFO  api       200 chart=c002 status=ok ms=446
+2025-12-18T14:11:02.877Z ERROR ci        tests.test_client.CacheTest.test_cache_freshness FAILED (an entry 0.3 s old should still be fresh with a 1 s TTL)
+2025-12-18T14:19:45.103Z INFO  ci        tests.test_client.CacheTest.test_cache_freshness passed (re-run)
