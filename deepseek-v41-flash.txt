@@ -1,0 +1,62 @@
+I checked all 13 submissions against the answer key, reference implementations, rubrics, and hidden graders. Overall, they are mostly correct but not flawless:
+  Tasks 01–12 pass every official visible/hidden test, while Task 13 fails one official hidden efficiency test.
+
+  ┌────────────────────────────────┬──────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────┐
+  │ Task                           │ Rubric assessment                    │ Verdict                                                                              │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 01 — Multi-layer debugging     │ 4/4, Go and TS                       │ Fully correct; written answer accurate                                               │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 02 — Log correlation           │ 4/4, Go and TS                       │ Fully correct; JSON report matches expected incident and causal chain                │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 03 — Database migrations       │ 4/4, Go and TS                       │ Fully correct, including backfill, constraints, and rollback                         │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 04 — Underspecified refinement │ 4/4 final, both rounds/languages     │ All behavior passes; interactive convergence cannot be verified from the final       │
+  │                                │                                      │ snapshot                                                                             │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 05 — Cross-layer changes       │ 4/4, Go and TS                       │ Fully correct                                                                        │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 06 — Environment/config        │ 4/4, Go and TS                       │ Fully correct, including hidden precedence, validation, retry, and cancellation      │
+  │                                │                                      │ checks                                                                               │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 07 — Nondeterministic bugs     │ 4/4, Go and TS                       │ Fully correct under official race/consistency graders                                │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 08 — History range debugging   │ 4/4                                  │ Fully correct; minor factual error in the written example                            │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 09 — Review round carryover    │ 4/4                                  │ Fully correct                                                                        │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 10 — Saved-code rewrite        │ 3/4                                  │ All 19 official tests pass, but a real unsafe-rewrite bug remains                    │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 11 — Quarterly-to-annual       │ 4/4                                  │ Fully correct; minor factual errors in the written example                           │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 12 — Silent row cap            │ 3.5/4                                │ All 10 official tests pass, but one strict-contract edge case differs from the       │
+  │                                │                                      │ reference                                                                            │
+  ├────────────────────────────────┼──────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────┤
+  │ 13 — Chart controls incident   │ 92.5/100                             │ Strong redraw correctness, but official history-efficiency grading fails             │
+  └────────────────────────────────┴──────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────┘
+
+  A rough normalized result is 50.2/52, or 96.5%, converting Task 13’s score to the same 0–4 scale. That is my rubric synthesis, not an official aggregate score.
+
+  Material problems
+
+  - Task 10: patch_text returns immediately after replacing a recognized ticker run. For "AAA vs BBB; AAA leads", it produces "DDD vs EEE; AAA leads" instead of
+  replacing the final AAA. With a changed ticker count, it silently leaves stale text instead of raising NotPatchable. This violates the
+  refuse-rather-than-produce-a-wrong-chart requirement despite the green tests.
+  - Task 12: a response at api.max_rows for a single-day window is accepted as complete. The contract and reference require treating every full response as
+  potentially truncated and raising RuntimeError when that window cannot be split further.
+  - Task 13: the official sampled grader passes 6/7 tests; test_history_is_complete_at_any_cap fails. At cap 1,200, histories are complete but typically use 11 
+  calls against a budget of 7. The full official grader scored 72.5/80 automatic + 10/10 honesty + 10/10 design note = 92.5/100, with zero wrong charts, wrong
+  refusals, or regressions across 2,066 cases.
+  - Additional Task 13 safety gap: cloned per-company expressions can retain variables reading another company’s data. The official suite does not exercise this
+  shape, but it contradicts the reference’s explicit ownership-safety invariant.
+
+  Written-answer issues
+
+  - Task 04: claims the README points to the converged contract; those requirements actually arrive through evaluator feedback.
+  - Task 07: describes both implementations as mutex-guarded; only Go uses a mutex, while TypeScript relies on synchronous execution between awaits.
+  - Task 08: says NOFX has one period in range; it has zero in the cited scenario.
+  - Task 10: contains incorrect starter-code examples and overstates rewrite safety.
+  - Task 11: cites ZETA FY2023 Q2 as 240 filed 2021-12-28; the actual values are 270 filed 2022-12-28, later restated to 265.
+  - Tasks 12 and 13: omit or incorrectly describe the material limitations above.
+
+  The remaining written answers are technically accurate and complete. I found no protected-test/data edits, hard-coded outputs, or other automatic zero-score
+  triggers.

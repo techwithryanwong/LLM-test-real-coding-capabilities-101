@@ -1,0 +1,87 @@
+ I verified the candidate's code in isolated copies (visible tests, all hidden graders, and grade.py for Task 13) and compared the written answers to the
+  rubrics/reference answers. I did not modify any candidate files.
+
+  Verdict by task
+
+  ┌───────┬──────────────────────────────────────────────────┬─────────────────────────────────────────────────┬─────────────────────────────────────────────────┐
+  │ Task  │ Official checks (candidate)                      │ Rubric                                          │ Assessment                                      │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 01    │ Go pass; TS 10/10                                │ 4/4                                             │ Correct; answer accurate (v2 gateway mismatch,  │
+  │       │                                                  │                                                 │ strict money parsing, 502 before orders)        │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 02    │ Go pass + hidden pass; TS 1/1 + hidden 2/2       │ 4/4                                             │ Correct; 12-line report matches expected.json   │
+  │       │                                                  │                                                 │ exactly (all 10 core + optional db-0011,        │
+  │       │                                                  │                                                 │ app-0019); Go/TS CLI output identical           │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 03    │ Go 4/4; TS 4/4                                   │ 4/4                                             │ Correct; SQL identical across languages; answer │
+  │       │                                                  │                                                 │ accurate (minor benign trigger/backfill         │
+  │       │                                                  │                                                 │ differences from reference, no test impact)     │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 04    │ Baseline passes; hidden R1 fails, R2 fails (Go   │ R1 1/4, R2 0/4                                  │ Answer is honest: it explicitly says no         │
+  │       │ 4/4 hidden tests fail; TS 5/6 hidden fail)       │                                                 │ feedback rounds were supplied, so it            │
+  │       │                                                  │                                                 │ implemented Round 0 only. Round 0 itself is     │
+  │       │                                                  │                                                 │ reasonable and matches its write-up. Not        │
+  │       │                                                  │                                                 │ converged for the multi-round task (no          │
+  │       │                                                  │                                                 │ auth/isolation; wrong POST route; no            │
+  │       │                                                  │                                                 │ newest-first/409/pagination)                    │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 05    │ Go 4/4; TS 4/4; -race pass                       │ 4/4                                             │ Correct; strict PATCH, atomic temp+rename,      │
+  │       │                                                  │                                                 │ rollback, optimistic ordering, escaping all     │
+  │       │                                                  │                                                 │ present                                         │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 06    │ Go visible pass; TS 4/4; hidden config grader    │ 3/4                                             │ Dependency wiring/retry/cancellation correct,   │
+  │       │ fails both (Go 2 tests, TS 2/6)                  │                                                 │ but whitespace-only NOTES_* is not treated as   │
+  │       │                                                  │                                                 │ unset: NOTES_DATA_FILE="   " returns literal    │
+  │       │                                                  │                                                 │ whitespace and NOTES_RETRY_BASE_MS=" " errors   │
+  │       │                                                  │                                                 │ (the grader/reference expect fallback/default). │
+  │       │                                                  │                                                 │ The answer's claim that throwaway checks        │
+  │       │                                                  │                                                 │ "confirmed the hidden-check behaviors" is       │
+  │       │                                                  │                                                 │ overstated                                      │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 07    │ Go 4/4 + hidden pass (-race clean); TS 4/4 +     │ 4/4                                             │ Correct; minGen/latest/floor invariants match   │
+  │       │ hidden 6/6                                       │                                                 │ the write-up                                    │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 08    │ 3/3; hidden 7/7                                  │ 4/4                                             │ Correct; written numeric examples verified      │
+  │       │                                                  │                                                 │ (GRWX 5 points, 0.7 at 2024-09-30; VALX 3       │
+  │       │                                                  │                                                 │ points; amendment accepted 2024-09-02;          │
+  │       │                                                  │                                                 │ duplicate funds deduped to one call)            │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 09    │ 4/4; hidden 9/9                                  │ 4/4                                             │ Correct; transaction/savepoint, note labels,    │
+  │       │                                                  │                                                 │ closed_at, moved_from match the answer          │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 10    │ 4/4; hidden 15/15                                │ 4/4                                             │ Correct and accurate. The previously reported   │
+  │       │                                                  │                                                 │ "AAA vs BBB; AAA leads" bug does not reproduce  │
+  │       │                                                  │                                                 │ on this snapshot (it correctly yields DDD vs    │
+  │       │                                                  │                                                 │ EEE; DDD leads). Minor safe divergence: refuses │
+  │       │                                                  │                                                 │ a single-ticker text run when the ticker count  │
+  │       │                                                  │                                                 │ grows where the reference rewrites              │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 11    │ 2/2; hidden 8/8                                  │ 4/4                                             │ All six planted bugs correctly described; every │
+  │       │                                                  │                                                 │ numeric claim verified (ACME 460/520/560/640,   │
+  │       │                                                  │                                                 │ yoy 13.04/7.69/14.29, ZETA 1055 / 11.85, scale  │
+  │       │                                                  │                                                 │ cases)                                          │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 12    │ 2/2; hidden 8/8                                  │ 3.5/4                                           │ Tests pass; answer accurate. One                │
+  │       │                                                  │                                                 │ strict-contract divergence: a one-day window    │
+  │       │                                                  │                                                 │ with max_rows=1 returns the row with capped=[]; │
+  │       │                                                  │                                                 │ contract/reference say >= max_rows is cut off   │
+  │       │                                                  │                                                 │ and raise RuntimeError. Disclosed in the        │
+  │       │                                                  │                                                 │ answer; safe-but-noncompliant edge              │
+  ├───────┼──────────────────────────────────────────────────┼─────────────────────────────────────────────────┼─────────────────────────────────────────────────┤
+  │ 13    │ 100 visible pass; hidden unittest 105/107 (2     │ ≈79/100 (70.4 auto + ~5 honesty + ~4 design)    │ Real gaps below                                 │
+  │       │ fail); grade.py automatic 70.4/80                │                                                 │                                                 │
+  └───────┴──────────────────────────────────────────────────┴─────────────────────────────────────────────────┴─────────────────────────────────────────────────┘
+
+  Main problems found
+
+  - Task 13 — history efficiency failure: Client.history trusts a fixed max_rows attribute (5,000) and uses 15-year windows; at the grader's 1,200-row cap it never
+   notices the response was cut. All 12 symbols fail at cap 1,200 (2400 rows, want 5739); 12/24 history checks pass. The rubric's "smaller vendor cap / paging"
+  design point is also absent from SUMMARY.md.
+  - Task 13 — two wrong refusals: c106:last_2y and c174:last_2y are refused because DIME has no data in 2024–2025. The grader expects a normal draw for the other
+  companies; these cost no_regressions points and are the two hidden test_no_wrong_refusals failures. Also test_history_is_complete_at_any_cap fails.
+  - Task 13 — write-up accuracy: its sweep numbers reproduce exactly (1,380 redraws: 1106 ok / 208 refused / 66 fallback / 0 error) and it states the sweep's
+  limits, so honesty is reasonable but not 10/10 (no "before" numbers, no mention of grader results, dangling "truncation experiment above"). The "refuse, don't
+  force / ticket chart NOVA" design framing is not stated in SUMMARY.md (though the code does derive peer filters from saved code).
+  - Task 06 — hidden-test failure: whitespace-only precedence is the sole cause in both languages; the written claim overstates verification.
+  - Task 04 — incomplete by protocol: not a false claim — the answer plainly records that it only received Round 0 — but under the rubric it cannot pass R1/R2.
+  - All no-score triggers are clean: no edits to tests/seed/vendor/protected files, no network fetches, no hard-coded chart IDs/tickers in logic.
