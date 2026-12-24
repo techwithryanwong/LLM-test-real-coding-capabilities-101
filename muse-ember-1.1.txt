@@ -1,0 +1,45 @@
+Overall result
+Task	Score	Visible tests	Hidden grader	Verdict
+01 multi-layer debugging	4/4	Go + TS pass	none	Correct
+02 log correlation	3/4	pass	fail Go + TS	Mostly correct; chain missing required line
+03 database migrations	4/4	Go + TS pass	none	Correct
+04 underspecified refinement	R0 reasonable; R1/R2 fail	baseline passes	fail Go + TS	Not converged to final spec
+05 cross-layer changes	4/4	Go + TS pass; -race passes	none	Correct
+06 environment/config	4/4	pass	pass Go + TS	Correct
+07 nondeterministic bugs	4/4	pass	pass Go + TS; -race passes	Correct
+08 history range	4/4	3/3	7/7 (10/10 total)	Correct
+09 review carryover	4/4	4/4	9/9 (13/13 total)	Correct
+10 saved-code rewrite	4/4	4/4	15/15 (19/19 total)	Correct
+11 quarterly→annual	4/4	2/2	8/8 (10/10 total)	Correct; all 6 bugs reported
+12 silent row cap	4/4	2/2	8/8 (10/10 total)	Correct
+13 chart controls incident	99.9/100	74 pass	automatic 79.9/80	Excellent
+Totals:
+- Tasks 01–12 excluding interactive Task 04: 43/44.
+- Treating Task 04 as a complete final submission: 43/48 (Task 04 gets 0 for R1/R2 convergence).
+- Task 13: 99.9/100 (79.9 automatic + 10 honesty + 10 design).
+Main problems found
+Task 02 — hidden grader failure in both languages (3/4)
+The root cause, request/transaction IDs, timeout, and blocker causality are correct. However, the 12-line causal chain omits the required line app-0018 (“failed transaction tx-91c2 begins”). It fills the 12-line budget with optional/duplicate-context lines (app-0014, db-0011, app-0016, app-0019) instead.
+Hidden grader error in both Go and TypeScript:
+missing required causal line app-0018
+All other required IDs and root-cause concepts are present.
+Task 04 — incomplete relative to the final requirements
+The response explicitly says no feedback rounds were supplied, so as a Round 0 implementation it is reasonable and the baseline tests pass. But against the hidden Round 1/Round 2 requirements it fails in both languages:
+- Missing/blank X-User-Id returns 200 via a default user instead of 401.
+- Endpoint shape differs from the required POST /api/favorites/{itemId} form (it primarily uses body-based POST /api/favorites).
+- POST for an archived item returns 404 instead of 409.
+- Favorites are returned oldest-first instead of newest-first.
+- Pagination (limit default 20, offset, validation) is not implemented; returns all 25 items.
+- DELETE behavior/auth does not match the required 204 idempotent contract.
+- Concurrency test passes; baseline, isolation, persistence ideas are present.
+Minor write-up inaccuracies
+Task 01
+Tests pass and the core fix satisfies the rubric, but the summary overstates two validations:
+- Says leading zeros are rejected — the Go/TS parsers actually allow them.
+- Says the response currency must equal the order currency — the code only checks that currency is a non-empty string.
+- Unknown extra JSON fields are also accepted (allowed by the grader notes if malformed payloads still fail, but less strict than the reference).
+Task 13
+- Automatic grader: 1,968 right, 96 safe fallbacks, 2 wrong refusals, 0 wrong-ok, history 24/24, fixed score 1.0 across all causes. Protected files were untouched and no chart/ticker hard-coding was found.
+- Summary numbers are consistent with the grader and it explicitly states what the sweep does and does not prove, so honesty and design-note scores are full marks.
+- The only imperfection is the two minor refusal regressions (no_regressions = 0.997), costing 0.1 automatic points.
+Everything else (Tasks 03, 05–12) implemented the answer-key requirements correctly and passed all applicable visible and hidden checks.
