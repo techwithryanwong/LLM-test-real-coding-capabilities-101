@@ -1,0 +1,60 @@
+Per-task results
+
+  ┌───────────────────────┬───────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Task                  │ Result                    │ Evidence                                                                                                 │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 01 multi-layer        │ 4/4*                      │ Go + TS pass, -race/vet pass                                                                             │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 02 log correlation    │ 4/4                       │ Visible + hidden pass Go & TS; report byte-identical to both CLIs; 12-line chain includes all required   │
+  │                       │                           │ lines                                                                                                    │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 03 migrations         │ 4/4                       │ Go 4/4, TS 4/4; SQL parity; seed backfill matches key; verify.sql 4 checks all 0; full rollback returns  │
+  │                       │                           │ exact 4-column schema                                                                                    │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 04 refinement         │ R0 reasonable; R1/R2 fail │ No feedback rounds were supplied; baseline + new tests pass, hidden R1/R2 fail                           │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 05 cross-layer        │ 4/4                       │ Go + TS 4/4 pass, -race pass, UI markers present                                                         │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 06 env/config         │ 3/4                       │ Hidden grader fails 2 config tests in both Go and TS                                                     │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 07 nondeterministic   │ 4/4                       │ Go hidden passes ×3 (-race), TS 6/6 hidden pass                                                          │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 08 history range      │ 4/4                       │ 3 visible + 7 hidden pass                                                                                │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 09 review carryover   │ 4/4                       │ 4 visible + 9 hidden pass                                                                                │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 10 saved-code rewrite │ 4/4                       │ 4 visible + 15 hidden pass                                                                               │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 11 quarterly→annual   │ 4/4                       │ 2 visible + 8 hidden pass; all 6 key bugs reported (plus one extra)                                      │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 12 silent row cap     │ 4/4                       │ 2 visible + 8 hidden pass                                                                                │
+  ├───────────────────────┼───────────────────────────┼──────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ 13 chart controls     │ ~88/100                   │ automatic 72.4/80; history only 12/24                                                                    │
+  └───────────────────────┴───────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+  Task 01–12 excluding interactive Task 04: about 43/44. Treating Task 04 as a final submission (R1/R2 convergence required): about 43/48.
+
+  Main problems
+
+  - Task 06 — whitespace-only env values break the hidden grader (both languages). The README/rubric treat trimmed-empty values as unset, so "   " should fall back
+   to legacy/default. The implementation treats only exact "" as unset:
+    - NOTES_DATA_FILE="   " returns spaces instead of falling back to NOTES_FILE (fails TestGraderDocumentedNamesWinAndLegacyFallback Go and the TS equivalent).
+    - NOTES_RETRY_BASE_MS=" " raises invalid ... must be a positive integer instead of defaulting to 200 (fails TestGraderRejectsInvalidNumericValues Go and TS).
+    - Dependency wiring and retry semantics/cancellation hidden tests all pass. The answer explicitly argues string values are not trimmed, which contradicts the
+  intended contract.
+  - Task 13 — history paging hard-codes the 5,000 cap. client.py uses HISTORY_PAGE_CAP = 5000 and stops on len(page) < HISTORY_PAGE_CAP, so with the grader's
+  1,200-row cap it treats the first 1,200-row page as complete. This is why history is 12/24 (all 5,000-cap cases pass; all 1,200-cap cases return 1,200 instead of
+   5,739 rows). Automatic score: fixed 40/40, no-regressions 24.9/25 (2 wrong refusals), history 7.5/15 → 72.4/80. Design note is also incomplete: it does not make
+   the "page until empty / don't assume 5,000" point, nor the "title is rewritten by the patcher, so check drawn content" trap. Honesty is strong: before/after
+  sweep numbers and evidence limits are stated.
+  - Task 04 — only Round 0 was implemented because Round 1/2 feedback was never supplied. Round 0 is sensible (global favorites, persistence, atomic writes;
+  baseline and own tests pass), so per the protocol it's acceptable for that round. As a final submission it fails both rounds: missing/blank X-User-Id gives
+  200/204 instead of 401, POST /api/favorites/{itemId} is 405 instead of 409/201, pagination missing (Go: 5 hidden tests fail; TS: 5/10 fail).
+  - Task 01 — minor Go range deviation. The Go gateway caps cents at Number.MAX_SAFE_INTEGER (9007199254740991) to match JS. The rubric's conversion criterion
+  explicitly expects Go to handle amounts above Number.MAX_SAFE_INTEGER / 100 digits, which the reference int64 code accepts. All visible tests still pass; this is
+   only a rubric subtlety.
+
+  Everything else
+
+  Tasks 02, 03, 05, 07–12 implement the intended fixes correctly and pass all applicable visible and hidden checks. No provided tests or protected assets were
+  modified, and the answer write-ups generally match the rubric criteria (root causes, fixes, and verification are reported accurately).
